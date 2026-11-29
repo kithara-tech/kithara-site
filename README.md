@@ -11,6 +11,7 @@ Site da Kithara, agência de eventos musicais de São José dos Campos (eventos 
 | `/pablo/` | `pablo/index.html` | Área do Pablo: música autoral, aulas e mentoria, materiais, "toque comigo" e criação/arranjo |
 | `/materiais/recorrencias/` | `materiais/recorrencias/index.html` | Trilha de recorrências lineares (MathJax) |
 | `/materiais/metodo-de-estudo/` | `materiais/metodo-de-estudo/index.html` | Pareto, curva ABC e ciclo de preparação |
+| `/proposta/?p=<slug>` | `proposta/index.html` + `proposta/dados.js` | Proposta de conversa personalizada por negócio (não indexada). Dados em `dados.js`; o link da agenda vai em `KTH_AGENDA` |
 
 `_fontes/` guarda os protótipos aprovados (referência) e não é publicado. As rotas antigas `/portfolio/` e `/apresentacao/` foram absorvidas por `/cases/`, `/sobre/` e `/pablo/`.
 
