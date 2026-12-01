@@ -76,3 +76,12 @@ Como não há build, basta importar o repositório e publicar a raiz:
 - **Netlify**: *Add new site → Import an existing project*, escolha o repo, deixe *Build command* vazio e *Publish directory* `.`.
 
 Publicando a raiz, a pasta `_fontes/` também vai junto; apague-a do repositório antes, se não quiser os protótipos no ar. Nos dois casos, o domínio próprio é configurado no painel do serviço. Se trocar de hospedagem, atualize as URLs `og:`/`twitter:` citadas acima.
+
+## Outros repositórios da Kithara
+
+O nome deste repositório não pode mudar: o GitHub Pages da organização só publica a partir de `kithara-tech.github.io`.
+
+| Repositório | O que é |
+|---|---|
+| [`gestao-de-bandas`](https://github.com/kithara-tech/gestao-de-bandas) (privado) | Bot de WhatsApp, check-in, agenda de ensaio e painel das bandas — o "bot de ensaios" citado em `/tecnologia/` |
+| [`pipeline-video-musica`](https://github.com/kithara-tech/pipeline-video-musica) | Pipeline local de edição dos vídeos de música |
