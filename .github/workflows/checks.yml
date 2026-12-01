@@ -1,0 +1,15 @@
+# Checagens do site em todo PR e na main. Não publica nada (isso é o pages.yml).
+name: Checagens
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Links e arquivos locais
+        run: python3 .github/scripts/checa-links.py
