@@ -186,7 +186,6 @@ code,kbd{font-family:ui-monospace,Menlo,monospace}
 <path class="g" d="M26 30 H74" stroke-width="5"/><path class="i" d="M33 76 H67" stroke-width="5"/>
 <path class="i" d="M44 33 V73 M50 33 V73 M56 33 V73" stroke-width="2.6"/></g></svg></div><div class="tx"><small>DIREÇÃO MUSICAL · MULTI-INSTRUMENTISTA</small><b>Pablo Carvalho</b><p>Violão, guitarra, baixo, bateria, teclado, sax e voz. Monta, ensaia e dirige cada formação.</p></div></article>
     <article class="artist"><div class="ph"><img loading="lazy" alt="Rina cantando no ThanatoFest" src="assets/posters/IMG_0635.jpg"></div><div class="tx"><small>VOZ · JAZZ &amp; MPB</small><b>Rina</b><p>Cantora. Em duo com o Pablo ou com a banda.</p><button type="button" data-f="rina">VER VÍDEOS →</button></div></article>
-    <article class="artist"><div class="ph"><img loading="lazy" alt="Lis cantando no ThanatoFest" src="assets/posters/IMG_0642.jpg"></div><div class="tx"><small>VOZ · JAZZ &amp; SOUL</small><b>Lis</b><p>Cantora. Em duo com o Pablo ou com a banda.</p><button type="button" data-f="lis">VER VÍDEOS →</button></div></article>
     <article class="artist"><div class="ph"><img loading="lazy" alt="Banda instrumental no ThanatoFest" src="assets/posters/IMG_0652.jpg"></div><div class="tx"><small>TRIO · JAZZ &amp; PROG METAL</small><b>Banda Instrumental</b><p>Guitarra, baixo e bateria. Do jazz ao prog metal, sem voz.</p><button type="button" data-f="banda">VER VÍDEOS →</button></div></article>
   </div>
 </div></section>
@@ -199,7 +198,6 @@ code,kbd{font-family:ui-monospace,Menlo,monospace}
     <div class="filters" role="tablist" aria-label="Filtrar por artista">
       <button type="button" role="tab" data-f="todos" aria-selected="true">Todos</button>
       <button type="button" role="tab" data-f="rina">Rina</button>
-      <button type="button" role="tab" data-f="lis">Lis</button>
       <button type="button" role="tab" data-f="banda">Banda Instrumental</button>
     </div>
     <div class="reels" id="reels"></div>
@@ -241,8 +239,8 @@ p();b.addEventListener("click",function(){var n=r.getAttribute("data-mode")==="d
 
 <script>
 (function(){
-  var V=[["IMG_0604","lis"],["IMG_0620","rina"],["IMG_0632","rina"],["IMG_0635","rina"],["IMG_0640","rina"],["IMG_0642","lis"],["IMG_0648","banda"],["IMG_0652","banda"],["IMG_0653","banda"]];
-  var N={rina:"Rina",lis:"Lis",banda:"Banda Instrumental"};
+  var V=[["IMG_0620","rina"],["IMG_0632","rina"],["IMG_0635","rina"],["IMG_0640","rina"],["IMG_0648","banda"],["IMG_0652","banda"],["IMG_0653","banda"]];
+  var N={rina:"Rina",banda:"Banda Instrumental"};
   var g=document.getElementById("reels");
   V.forEach(function(v,i){
     var b=document.createElement("button");b.type="button";b.className="reel";b.dataset.a=v[1];
