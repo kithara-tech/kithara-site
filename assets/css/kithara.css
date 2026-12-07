@@ -71,8 +71,9 @@ html[data-mode="dark"] .meander,.on-deep .meander,.kfoot .meander{background-ima
 .kbar .nm b{font:700 11px var(--display);letter-spacing:.3em;color:var(--goldtext)}
 .kbar .nm span{font:600 15px var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kbar .kcta{margin-left:auto;flex:0 0 auto;min-height:44px;padding:0 14px;font-size:11px;letter-spacing:.1em}
-.kbar .mode{flex:0 0 auto;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid var(--gold);background:var(--deep);color:var(--ondeep);display:grid;place-items:center;cursor:pointer}
-.kbar .mode svg{width:18px;height:18px}
+.kbar .mode{flex:0 0 auto;height:44px;padding:0 12px;border-radius:22px;border:1px solid var(--gold);background:transparent;color:var(--ink);display:inline-flex;align-items:center;gap:6px;cursor:pointer;font:600 12px/1 var(--body);letter-spacing:.02em}
+.kbar .mode svg{width:16px;height:16px;flex:0 0 auto}
+.kbar .mode:hover{color:var(--goldtext)}
 .knav{order:5;flex:1 0 100%;display:flex;justify-content:space-between;gap:2px;overflow-x:auto;scrollbar-width:none;margin:0 -8px}
 .knav::-webkit-scrollbar{display:none}
 .knav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;font:600 14px/1 var(--body);text-decoration:none;color:var(--ink);border-bottom:2px solid transparent;white-space:nowrap}
@@ -587,3 +588,11 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
 /* faixa de fotos do case na home */
 .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 16px;text-decoration:none}
 .strip img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:2px;border:1px solid var(--line);display:block}
+
+/* Botão de tema com texto: no celular, a linha 1 (marca + proposta + tema) cabe em 390px sem quebrar */
+@media (max-width:719px){
+  .kbar .brandlink{flex:1 1 0}
+  .kbar .kcta{padding:0 10px;letter-spacing:.06em}
+  .kbar .mode{padding:0 10px;gap:5px}
+  .kbar .nm span{white-space:normal;font-size:14px;line-height:1.05}
+}
