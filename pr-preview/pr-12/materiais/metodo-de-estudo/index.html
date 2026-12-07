@@ -2,12 +2,12 @@
 <html lang="pt-BR" data-mode="light">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="../../assets/js/tema.js?v=9542f8d"></script>
+<script src="../../assets/js/tema.js?v=fe49a91"></script>
 <title>Pareto, curva ABC e ciclo de preparação · Kithara</title>
 <meta name="description" content="Material gratuito de Pablo Carvalho: como escolher o que estudar para provas difíceis com a regra de Pareto e a curva ABC das questões, e como organizar os meses em fases até a prova.">
-<meta name="theme-color" content="#F4F0E8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#17150F" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F0E8">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -15,28 +15,29 @@
 <meta property="og:site_name" content="Kithara · Eventos musicais">
 <meta property="og:title" content="Pareto, curva ABC e ciclo de preparação · Kithara">
 <meta property="og:description" content="Material gratuito de Pablo Carvalho: como escolher o que estudar para provas difíceis com a regra de Pareto e a curva ABC das questões, e como organizar os meses em fases até a prova.">
-<meta property="og:url" content="https://kithara-tech.github.io/materiais/metodo-de-estudo/">
-<meta property="og:image" content="https://kithara-tech.github.io/assets/og.png">
+<link rel="canonical" href="https://kitharatech.com/materiais/metodo-de-estudo/">
+<meta property="og:url" content="https://kitharatech.com/materiais/metodo-de-estudo/">
+<meta property="og:image" content="https://kitharatech.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lira dourada da Kithara com o nome Pablo Carvalho · Kithara">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pareto, curva ABC e ciclo de preparação · Kithara">
 <meta name="twitter:description" content="Material gratuito de Pablo Carvalho: como escolher o que estudar para provas difíceis com a regra de Pareto e a curva ABC das questões, e como organizar os meses em fases até a prova.">
-<meta name="twitter:image" content="https://kithara-tech.github.io/assets/og.png">
+<meta name="twitter:image" content="https://kitharatech.com/assets/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/kithara.css?v=9542f8d">
+<link rel="stylesheet" href="../../assets/css/kithara.css?v=fe49a91">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="kbar">
   <div class="in">
     <a class="brandlink" href="../../"><svg class="emb" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><circle class="g" cx="50" cy="50" r="46" stroke-width="3"/><path class="i" d="M36 74 C26 60 25 42 31 28 M64 74 C74 60 75 42 69 28" stroke-width="5"/><path class="g" d="M26 30 H74" stroke-width="5"/><path class="i" d="M33 76 H67" stroke-width="5"/><path class="i" d="M44 33 V73 M50 33 V73 M56 33 V73" stroke-width="2.6"/></g></svg><span class="nm"><b>ΚΙΘΑΡΑ</b><span>Eventos musicais</span></span><span class="sr"> · página inicial</span></a>
-    <nav class="knav" aria-label="Menu principal"><a href="../../#eventos">Eventos</a><a href="../../cases/">Cases</a><a href="../../tecnologia/">Tecnologia</a><a href="../../sobre/">Sobre</a><a href="../../pablo/">Pablo</a></nav>
+    <nav class="knav" aria-label="Menu principal"><a href="../../#eventos">Eventos</a><a href="../../cases/">Cases</a><a href="../../tecnologia/">Tecnologia</a><a href="../../#palestras">Palestras</a><a href="../../sobre/">Sobre</a></nav>
     <a class="btn solid kcta" href="https://wa.me/5512991745185?text=Oi%2C%20Pablo%21%20Vi%20o%20m%C3%A9todo%20de%20estudo%20para%20provas%20dif%C3%ADceis%20no%20seu%20site%20e%20queria%20tirar%20uma%20d%C3%BAvida.">Tirar dúvida</a>
-    <button class="mode" id="mode" type="button" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="mode" id="mode" type="button" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span class="ml">Escuro</span></button>
   </div>
   <div class="ktoc"><nav class="ktabs" data-spy aria-label="Nesta página"><span class="ktoc-lbl" aria-hidden="true">Nesta página</span><a href="#ideia"><span>01</span>A ideia</a><a href="#pareto"><span>02</span>Regra de Pareto</a><a href="#assuntos"><span>03</span>Quais assuntos primeiro</a><a href="#abc"><span>04</span>Curva ABC</a><a href="#ciclo"><span>05</span>Ciclo de preparação</a><a href="#pratica"><span>06</span>Na prática</a><a href="#resumo"><span>07</span>Resumo</a><a href="#fontes"><span>08</span>Fontes</a></nav></div>
 </header>
@@ -194,10 +195,8 @@
       <a href="../../">Início</a>
       <a href="../../cases/">Cases</a>
       <a href="../../tecnologia/">Tecnologia</a>
+      <a href="../../#palestras">Palestras</a>
       <a href="../../sobre/">Sobre</a>
-      <a href="../../pablo/">Pablo</a>
-      <a href="../../materiais/recorrencias/">Recorrências</a>
-      <a href="../../materiais/metodo-de-estudo/">Método de estudo</a>
     </nav>
     <nav class="social" aria-label="Contato">
       <a href="https://tally.so/r/ArBAZB">Pedir proposta</a>
@@ -206,9 +205,10 @@
       <a href="https://www.instagram.com/pablocarvalhosm/">Instagram</a>
       <a href="https://www.linkedin.com/in/pablo-carvalho-pcns8896">LinkedIn</a>
     </nav>
-    <p class="fine">ΚΙΘΑΡΑ · AGÊNCIA DE EVENTOS MUSICAIS<br>PABLO CARVALHO · FOUNDER<br>SÃO JOSÉ DOS CAMPOS · SP</p>
+    <p class="kfoot-pablo"><a href="../../pablo/">Conheça o Pablo, o founder: shows, aulas de música e criação →</a></p>
+    <p class="fine">ΚΙΘΑΡΑ · AGÊNCIA DE EVENTOS MUSICAIS<br>PABLO CARVALHO · FOUNDER<br>SÃO PAULO · MINAS GERAIS · RIO DE JANEIRO</p>
   </div>
 </footer>
-<script src="../../assets/js/site.js?v=9542f8d" defer></script>
+<script src="../../assets/js/site.js?v=fe49a91" defer></script>
 </body>
 </html>
