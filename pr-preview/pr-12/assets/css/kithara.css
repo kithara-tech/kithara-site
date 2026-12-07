@@ -651,3 +651,17 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
 .kfoot-pablo a{font:600 14px/1.4 var(--body);color:var(--gold2);text-decoration:none}
 .kfoot-pablo a:hover{text-decoration:underline}
 .kbar-pablo .nm b{letter-spacing:.08em;font-size:10px;white-space:nowrap}
+
+/* ---------- Investidores: camadas do potencial ---------- */
+.pot{display:grid;gap:12px;margin:6px 0 16px}
+.pot-row{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;padding:16px;border:1px solid var(--line);border-radius:4px;background:var(--card)}
+.pot-row.hi{border-color:var(--gold);border-width:2px}
+.pot-n{margin:0;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);font:700 18px var(--display);color:var(--goldtext)}
+.pot-row h3{margin:2px 0 6px}
+.pot-row p{margin:0 0 10px}
+.pot-kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 8px}
+.pot-kv div{border-top:2px solid var(--gold);padding-top:6px}
+.pot-kv dt{font-size:12px;color:var(--muted);line-height:1.25}
+.pot-kv dd{margin:2px 0 0;font:700 clamp(16px,4.4vw,20px)/1.15 var(--body);color:var(--ink)}
+.pot-note{font-size:13px;color:var(--muted);margin:0}
+@media (max-width:420px){.pot-row{grid-template-columns:1fr}.pot-n{width:36px;height:36px;font-size:15px}}
