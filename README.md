@@ -40,7 +40,7 @@ Abra http://localhost:8000. Use um servidor; abrir o arquivo direto (`file://`) 
 - **Mensagens do WhatsApp**: os links são `https://wa.me/5512991745185?text=<mensagem codificada>`. As da agência começam com "Oi! Vi o site da Kithara…"; as da área do Pablo, com "Oi Pablo!…". Para gerar uma nova, rode no console do navegador `encodeURIComponent("Oi! ...")`.
 - **Visual**: `assets/css/kithara.css` (tokens do tema claro Musageta e do escuro Bronze no topo; a seção 11 é o desktop ≥ 1024px). O tema fica em `assets/js/tema.js`: segue o sistema na primeira visita e salva a escolha em `localStorage("kth-mode")`.
 - **Mídia**: `assets/videos/`, `assets/posters/` (um `.jpg` por vídeo, mesmo nome) e `assets/audio/`.
-- **Compartilhamento**: `assets/og.png` (1200×630) e `assets/favicon.svg`. As tags Open Graph usam a URL do GitHub Pages; se o site mudar de domínio, troque `https://kithara-tech.github.io/` nas tags `og:` e `twitter:` de cada página.
+- **Compartilhamento**: `assets/og.png` (1200×630) e `assets/favicon.svg`. O domínio é `https://kitharatech.com/`: aparece no `canonical`, nas tags `og:`/`twitter:` de cada página, no `sitemap.xml` e no `robots.txt`. Se o domínio mudar, troque em todos esses lugares.
 
 ## Pendências (nada disto aparece no site até ser preenchido)
 
