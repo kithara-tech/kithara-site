@@ -1,7 +1,6 @@
-# Publica o site no GitHub Pages (branch gh-pages).
+# Monta o site e publica na branch gh-pages.
 #  A Hostinger publica kitharatech.com a partir da branch gh-pages (auto-deploy a cada push).
-#  - push na main        -> https://kitharatech.com/ (e https://kithara-tech.github.io/)
-#                           antes da mudança para a org: https://<usuario>.github.io/<repo>/
+#  - push na main        -> https://kitharatech.com/
 #  - pull request aberto -> https://kitharatech.com/pr-preview/pr-<N>/
 #    (o link é comentado automaticamente no PR e o preview é apagado quando o PR fecha)
 name: Deploy GitHub Pages

@@ -73,9 +73,9 @@ Em cada deploy, o workflow acrescenta `?v=<commit>` aos CSS e JS de todas as pá
 
 ## Outros repositórios da Kithara
 
-O nome deste repositório não pode mudar: o GitHub Pages da organização só publica a partir de `kithara-tech.github.io`.
+Este repositório se chamava `kithara-tech.github.io` até 2026-12-07. O site é publicado pela Hostinger a partir da branch `gh-pages`; o endereço `kithara-tech.github.io` deixou de existir com o renome.
 
 | Repositório | O que é |
 |---|---|
-| [`gestao-de-bandas`](https://github.com/kithara-tech/gestao-de-bandas) (privado) | Bot de WhatsApp, check-in, agenda de ensaio e painel das bandas — o "bot de ensaios" citado em `/tecnologia/` |
-| [`pipeline-video-musica`](https://github.com/kithara-tech/pipeline-video-musica) | Pipeline local de edição dos vídeos de música |
+| [`kithara-plataforma`](https://github.com/kithara-tech/kithara-plataforma) (privado) | Bot de WhatsApp, check-in, agenda de ensaio e painel das bandas — o "bot de ensaios" citado em `/tecnologia/` |
+| [`kithara-conteudo`](https://github.com/kithara-tech/kithara-conteudo) (privado) | Pipeline local de edição dos vídeos de música |
