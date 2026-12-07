@@ -9,6 +9,14 @@
   if(m!=="dark") m="light";
   root.setAttribute("data-mode",m);
 
+  // Proposta de visual (só para comparar no preview): ?visual=palco|editorial|atual, guardada na visita.
+  // O /pablo/ fica de fora: é outro público e outro visual.
+  try{
+    var q=(location.search.match(/[?&]visual=(\w+)/)||[])[1], L=q||sessionStorage.getItem("kth-look");
+    if(q) sessionStorage.setItem("kth-look",q);
+    if(L&&L!=="atual"&&!/\/pablo\//.test(location.pathname)) root.setAttribute("data-look",L);
+  }catch(e){}
+
   // Chegada por troca lateral de página (site.js grava a direção antes de sair).
   try{
     var d=sessionStorage.getItem("kth-dir");

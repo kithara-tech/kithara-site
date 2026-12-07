@@ -188,6 +188,25 @@
     }catch(e){}
   }
 
+  /* ---------- Seletor de visual (só no preview) ---------- */
+  (function(){
+    var on=/\/pr-preview\//.test(location.pathname)||/[?&]visual=/.test(location.search);
+    if(!on||/\/pablo\//.test(location.pathname)) return;
+    var opts=[["atual","Atual"],["palco","Palco"],["editorial","Editorial"]];
+    var cur=root.getAttribute("data-look")||"atual";
+    var box=document.createElement("div");
+    box.className="klook";box.setAttribute("role","group");box.setAttribute("aria-label","Proposta de visual");
+    box.innerHTML="<span>Visual</span>"+opts.map(function(o){return '<button type="button" data-l="'+o[0]+'" aria-pressed="'+(o[0]===cur)+'">'+o[1]+'</button>';}).join("");
+    document.body.appendChild(box);
+    box.addEventListener("click",function(e){
+      var b=e.target.closest("button");if(!b) return;
+      var l=b.getAttribute("data-l");
+      try{sessionStorage.setItem("kth-look",l);}catch(_){}
+      if(l==="atual") root.removeAttribute("data-look"); else root.setAttribute("data-look",l);
+      [].forEach.call(box.querySelectorAll("button"),function(x){x.setAttribute("aria-pressed",String(x===b));});
+    });
+  })();
+
   /* ---------- 3. Fluidez ---------- */
   if(calm||!main||!("IntersectionObserver" in window)) return;
 
