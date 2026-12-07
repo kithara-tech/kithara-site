@@ -1,13 +1,12 @@
 /* Kithara · tema claro (Musageta) e escuro (Bronze).
-   - 1ª visita: segue o sistema (prefers-color-scheme).
-   - O botão #mode alterna e salva a escolha em localStorage("kth-mode").
+   - O claro é sempre o padrão: toda visita nova abre no claro, mesmo com o sistema no escuro.
+   - O botão #mode (ícone + "Escuro"/"Claro") alterna e guarda a escolha só nesta visita (sessionStorage).
    Carregado no <head>, sem defer, para aplicar o tema antes da pintura. */
 (function(){
   var KEY="kth-mode", root=document.documentElement, m=null;
-  try{m=localStorage.getItem(KEY)}catch(e){}
-  if(m!=="dark"&&m!=="light"){
-    m=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";
-  }
+  try{localStorage.removeItem(KEY)}catch(e){}
+  try{m=sessionStorage.getItem(KEY)}catch(e){}
+  if(m!=="dark") m="light";
   root.setAttribute("data-mode",m);
 
   var SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
@@ -18,14 +17,14 @@
     if(!b) return;
     function paint(){
       var d=root.getAttribute("data-mode")==="dark";
-      b.innerHTML=d?SUN:MOON;
+      b.innerHTML=(d?SUN:MOON)+'<span class="ml">'+(d?"Claro":"Escuro")+'</span>';
       b.setAttribute("aria-label",d?"Mudar para o tema claro (Musageta)":"Mudar para o tema escuro (Bronze)");
     }
     paint();
     b.addEventListener("click",function(){
       var n=root.getAttribute("data-mode")==="dark"?"light":"dark";
       root.setAttribute("data-mode",n);
-      try{localStorage.setItem(KEY,n)}catch(e){}
+      try{sessionStorage.setItem(KEY,n)}catch(e){}
       paint();
       try{document.dispatchEvent(new CustomEvent("kth-mode",{detail:n}))}catch(e){}
     });
