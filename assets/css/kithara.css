@@ -641,3 +641,9 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
   .hero .lyre,.sechead .muse-img,.sechead .numeral{will-change:translate}
   @media (hover:hover){.offers .panel:hover{translate:0 -3px;box-shadow:0 14px 30px -22px rgba(0,0,0,.45)}}
 }
+
+/* ---------- 16. Menu: dois lados ----------
+   Eventos · Cases · Tecnologia · Sobre é a Kithara; "Pablo" (o lado artista)
+   fica separado por um traço dourado. */
+.knav .kside{position:relative;margin-left:4px;padding-left:16px}
+.knav .kside::before{content:"";position:absolute;left:3px;top:13px;bottom:13px;width:1px;background:var(--gold)}

@@ -8,9 +8,8 @@ Site da Kithara, agência de eventos musicais de São Paulo e região, com opera
 | `/cases/` | `cases/index.html` | Case ThanatoFest: ficha do evento, artistas e vídeos ao vivo com filtro |
 | `/tecnologia/` | `tecnologia/index.html` | Oferta de tecnologia para negócios da música |
 | `/sobre/` | `sobre/index.html` | A Kithara (origem do nome) e o founder |
-| `/pablo/` | `pablo/index.html` | Área do Pablo: música autoral, aulas e mentoria, materiais, "toque comigo" e criação/arranjo |
-| `/materiais/recorrencias/` | `materiais/recorrencias/index.html` | Trilha de recorrências lineares (MathJax) |
-| `/materiais/metodo-de-estudo/` | `materiais/metodo-de-estudo/index.html` | Pareto, curva ABC e ciclo de preparação |
+| `/pablo/` | `pablo/index.html` | Lado artista do Pablo: música autoral, "por dentro" das canções, "toque comigo" e criação/arranjo. Separado no menu por um traço dourado |
+| `/materiais/recorrencias/` e `/materiais/metodo-de-estudo/` | `materiais/*/index.html` | Materiais de estudo (educação). Fora do site desde 07/12/2026: sem link no menu, rodapé ou sitemap e com `noindex`; continuam no ar só para quem já tem o link |
 | `/investidores/` | `investidores/index.html` | Página para investidores (não indexada, sem link no menu, enviada no privado). Só informação pública; números e condições vão pelo WhatsApp |
 | `/proposta/?p=<slug>` | `proposta/index.html` + `proposta/dados.js` | Proposta de conversa personalizada por negócio (não indexada). Dados em `dados.js`; o link da agenda vai em `KTH_AGENDA` |
 
@@ -35,7 +34,7 @@ Abra http://localhost:8000. Use um servidor; abrir o arquivo direto (`file://`) 
 
 - **Textos**: direto no `index.html` de cada rota. Cada seção tem um comentário (`<!-- I O QUE FAZEMOS -->`, `<!-- IV TOQUE COMIGO -->` …).
 - **Briefing de eventos** (ação principal, botão dourado): `tally.so/r/ArBAZB`. O mesmo formulário recebe a lista do próximo festival (marcas e artistas).
-- **Outros formulários Tally**: mentoria `tally.so/r/bZWKPe`, tecnologia `tally.so/r/kbNKq6`.
+- **Outros formulários Tally**: tecnologia `tally.so/r/kbNKq6`. Educação (aulas, mentoria, materiais de estudo) não entra no site.
 - **Contatos**: WhatsApp `5512991745185`, `pablocnsantos2@gmail.com`, `@pablocarvalhosm` e o LinkedIn aparecem no contato da home, na área do Pablo e no rodapé (igual em todas). Para trocar algum, faça um "substituir em todos os arquivos".
 - **Mensagens do WhatsApp**: os links são `https://wa.me/5512991745185?text=<mensagem codificada>`. As da agência começam com "Oi! Vi o site da Kithara…"; as da área do Pablo, com "Oi Pablo!…". Para gerar uma nova, rode no console do navegador `encodeURIComponent("Oi! ...")`.
 - **Visual**: `assets/css/kithara.css` (tokens do tema claro Musageta e do escuro Bronze no topo; a seção 11 é o desktop ≥ 1024px). O tema fica em `assets/js/tema.js`: segue o sistema na primeira visita e salva a escolha em `localStorage("kth-mode")`.
