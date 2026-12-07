@@ -1,7 +1,8 @@
 # Publica o site no GitHub Pages (branch gh-pages).
-#  - push na main        -> https://kithara-tech.github.io/ (repo kithara-tech/kithara-tech.github.io)
+#  A Hostinger publica kitharatech.com a partir da branch gh-pages (auto-deploy a cada push).
+#  - push na main        -> https://kitharatech.com/ (e https://kithara-tech.github.io/)
 #                           antes da mudança para a org: https://<usuario>.github.io/<repo>/
-#  - pull request aberto -> https://<usuario>.github.io/<repo>/pr-preview/pr-<N>/
+#  - pull request aberto -> https://kitharatech.com/pr-preview/pr-<N>/
 #    (o link é comentado automaticamente no PR e o preview é apagado quando o PR fecha)
 name: Deploy GitHub Pages
 
@@ -33,8 +34,8 @@ jobs:
         if: github.event.action != 'closed'
         run: |
           mkdir -p _site
-          cp index.html _site/
-          cp -r cases tecnologia sobre pablo materiais investidores assets _site/
+          cp index.html robots.txt sitemap.xml _site/
+          cp -r cases tecnologia sobre pablo materiais investidores proposta assets _site/
           # Cache-busting: o GitHub Pages deixa CSS/JS em cache por 10 min no navegador.
           # Acrescenta ?v=<commit> aos arquivos de todas as páginas para cada deploy forçar a versão nova.
           V="${GITHUB_SHA::7}"

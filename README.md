@@ -61,23 +61,15 @@ Os blocos de prova estão **comentados** no HTML com `<!-- PENDENTE: ... -->`, p
 
 ## Deploy
 
-O workflow `.github/workflows/pages.yml` publica no GitHub Pages (branch `gh-pages`):
+Tudo automático:
 
-- **push na `main`** → https://kithara-tech.github.io/ (repositório `kithara-tech/kithara-tech.github.io`; enquanto o repo não for movido para a organização, o endereço é `https://<usuario>.github.io/<repo>/`)
-- **pull request** → preview em `…/pr-preview/pr-<N>/`. O link é comentado no PR, e o preview é apagado quando o PR fecha.
+1. **PR aberto ou atualizado** → o GitHub Actions monta o site e publica um preview em `gh-pages/pr-preview/pr-N/`. A Hostinger puxa a `gh-pages` a cada push, então o preview abre em **https://kitharatech.com/pr-preview/pr-N/** (o link também aparece comentado no PR). Os previews ficam fora do Google (`Disallow: /pr-preview/` no `robots.txt`).
+2. **Merge na main** → o mesmo workflow publica a raiz da `gh-pages`, e a Hostinger atualiza **https://kitharatech.com/**.
+3. **PR fechado** → o preview é apagado.
 
-Como todos os caminhos são relativos, o site funciona tanto na raiz quanto em subpasta.
+A Hostinger tem auto-deploy da branch `gh-pages` (não da `main`): assim só vai para o ar o que o workflow monta (sem `_fontes/`, README ou `.github/`), com cache-busting.
 
-Em cada deploy, o workflow acrescenta `?v=<commit>` aos CSS e JS de todas as páginas para driblar o cache.
-
-### Alternativa: Vercel ou Netlify
-
-Como não há build, basta importar o repositório e publicar a raiz:
-
-- **Vercel**: *Add New → Project*, escolha o repo, *Framework Preset: Other*, deixe *Build Command* vazio e *Output Directory* `.`.
-- **Netlify**: *Add new site → Import an existing project*, escolha o repo, deixe *Build command* vazio e *Publish directory* `.`.
-
-Publicando a raiz, a pasta `_fontes/` também vai junto; apague-a do repositório antes, se não quiser os protótipos no ar. Nos dois casos, o domínio próprio é configurado no painel do serviço. Se trocar de hospedagem, atualize as URLs `og:`/`twitter:` citadas acima.
+Em cada deploy, o workflow acrescenta `?v=<commit>` aos CSS e JS de todas as páginas para driblar o cache. Como todos os caminhos são relativos, o site funciona na raiz e em subpasta.
 
 ## Outros repositórios da Kithara
 
