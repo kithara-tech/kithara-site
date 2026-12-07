@@ -642,8 +642,14 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
   @media (hover:hover){.offers .panel:hover{translate:0 -3px;box-shadow:0 14px 30px -22px rgba(0,0,0,.45)}}
 }
 
-/* ---------- 16. Menu: dois lados ----------
-   Eventos · Cases · Tecnologia · Sobre é a Kithara; "Pablo" (o lado artista)
-   fica separado por um traço dourado. */
-.knav .kside{position:relative;margin-left:4px;padding-left:16px}
-.knav .kside::before{content:"";position:absolute;left:3px;top:13px;bottom:13px;width:1px;background:var(--gold)}
+/* ---------- 16. Dois públicos ----------
+   kitharatech.com (Eventos · Cases · Tecnologia · Palestras · Sobre) é B2B.
+   /pablo/ é um mini-site próprio (B2C): cabeçalho e rodapé dele, sem swipe
+   entre páginas; o link "Kithara ↗" leva de volta. */
+.pmark{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;flex:0 0 auto;font:700 12px/1 var(--display);letter-spacing:.04em;color:var(--goldtext)}
+.knav .kback{color:var(--muted);font-size:13px}
+.knav a.on{color:var(--goldtext);border-bottom-color:var(--gold)}
+.kfoot-pablo{margin:18px 0 0;text-align:center}
+.kfoot-pablo a{font:600 14px/1.4 var(--body);color:var(--gold2);text-decoration:none}
+.kfoot-pablo a:hover{text-decoration:underline}
+.kbar-pablo .nm b{letter-spacing:.08em;font-size:10px;white-space:nowrap}
