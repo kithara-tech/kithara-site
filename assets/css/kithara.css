@@ -596,3 +596,48 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
   .kbar .mode{padding:0 10px;gap:5px}
   .kbar .nm span{white-space:normal;font-size:14px;line-height:1.05}
 }
+
+/* ---------- 15. Navegação lateral e fluidez (site.js) ----------
+   Troca de página deslizando o dedo, atalhos anterior/próxima no fim de cada
+   página principal, blocos que surgem ao rolar e barra de progresso de leitura.
+   Com "reduzir movimento" ligado, nada anima. */
+.kpager{padding:8px 0 40px}
+.kpager .wrap{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpager .pg{display:grid;gap:4px;min-height:72px;padding:14px 16px;border:1px solid var(--line);border-radius:2px;background:var(--card);text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.kpager .pg.next{text-align:right;grid-column:2}
+.kpager .pg small{font:700 10px/1 var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--goldtext)}
+.kpager .pg b{font:700 20px/1.15 var(--serif)}
+.kpager .pg:hover{border-color:var(--gold)}
+.kpager .pg:active{transform:scale(.98)}
+.pdots{grid-column:1 / -1;display:flex;align-items:center;justify-content:center;gap:7px;margin:6px 0 0}
+.pdots i{width:6px;height:6px;border-radius:50%;background:var(--line);transition:width .3s,background .3s}
+.pdots i.on{width:20px;border-radius:3px;background:var(--gold)}
+.pdots .hint{margin-left:8px;font:600 12px var(--body);color:var(--muted)}
+@media (pointer:fine){.pdots .hint{display:none}}
+
+.kedge{position:fixed;top:50%;z-index:60;padding:10px 14px;border-radius:999px;background:var(--deep);color:var(--ondeep);font:700 11px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;pointer-events:none;opacity:0;transform:translateY(-50%) scale(.9);transition:opacity .15s,transform .15s,background .15s}
+.kedge.l{left:10px}.kedge.r{right:10px}
+.kedge.on{opacity:.85;transform:translateY(-50%) scale(1)}
+.kedge.go{opacity:1;background:var(--gold);color:#1c150a}
+
+.kswipe-hint{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));z-index:60;transform:translate(-50%,20px);opacity:0;padding:11px 16px;border-radius:999px;background:var(--deep);color:var(--ondeep);font:600 13px/1 var(--body);white-space:nowrap;pointer-events:none;transition:opacity .4s,transform .4s;box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
+.kswipe-hint.on{opacity:1;transform:translate(-50%,0)}
+.kswipe-hint span{color:var(--gold2);display:inline-block}
+
+.kprog{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--gold2),var(--gold));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+
+@media (prefers-reduced-motion:no-preference){
+  @keyframes kth-in-next{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
+  @keyframes kth-in-prev{from{opacity:0;transform:translateX(-36px)}to{opacity:1;transform:none}}
+  html.kth-enter-next #conteudo{animation:kth-in-next .42s cubic-bezier(.2,.8,.2,1) both}
+  html.kth-enter-prev #conteudo{animation:kth-in-prev .42s cubic-bezier(.2,.8,.2,1) both}
+  html.kth-leave-next #conteudo,html.kth-leave-prev #conteudo{transition:opacity .17s ease-in,transform .17s ease-in;opacity:0}
+  html.kth-leave-next #conteudo{transform:translateX(-36px)}
+  html.kth-leave-prev #conteudo{transform:translateX(36px)}
+
+  .panel{transition:translate .25s,box-shadow .25s,border-color .25s}
+  .rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--rvd,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--rvd,0s),translate .25s,box-shadow .25s}
+  .rv.in{opacity:1;transform:none}
+  .hero .lyre,.sechead .muse-img,.sechead .numeral{will-change:translate}
+  @media (hover:hover){.offers .panel:hover{translate:0 -3px;box-shadow:0 14px 30px -22px rgba(0,0,0,.45)}}
+}
