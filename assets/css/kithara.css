@@ -599,7 +599,7 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
 
 /* ---------- 15. Navegação lateral e fluidez (site.js) ----------
    Troca de página deslizando o dedo, atalhos anterior/próxima no fim de cada
-   página principal, blocos que surgem ao rolar e barra de progresso de leitura.
+   página principal e barra de progresso de leitura.
    Com "reduzir movimento" ligado, nada anima. */
 .kpager{padding:8px 0 40px}
 .kpager .wrap{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -636,8 +636,6 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
   html.kth-leave-prev #conteudo{transform:translateX(36px)}
 
   .panel{transition:translate .25s,box-shadow .25s,border-color .25s}
-  .rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--rvd,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--rvd,0s),translate .25s,box-shadow .25s}
-  .rv.in{opacity:1;transform:none}
   .hero .lyre,.sechead .muse-img,.sechead .numeral{will-change:translate}
   @media (hover:hover){.offers .panel:hover{translate:0 -3px;box-shadow:0 14px 30px -22px rgba(0,0,0,.45)}}
 }
