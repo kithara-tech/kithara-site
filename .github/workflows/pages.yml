@@ -67,4 +67,6 @@ jobs:
           source-dir: _site
           preview-branch: gh-pages
           umbrella-dir: pr-preview
+          # Link comentado no PR já no domínio oficial (a Hostinger publica a gh-pages).
+          pages-base-url: kitharatech.com
           action: auto
