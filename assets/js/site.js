@@ -29,6 +29,22 @@
     secs.forEach(function(s){if(s)io.observe(s);});
   })();
 
+  // Menu do /pablo/ (âncoras): acende a seção que está na tela.
+  (function(){
+    var nav=document.querySelector(".kbar-pablo .knav");
+    if(!nav||!("IntersectionObserver" in window)) return;
+    var links=[].slice.call(nav.querySelectorAll('a[href^="#"]'));
+    var secs=links.map(function(a){return document.getElementById(a.getAttribute("href").slice(1));});
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var i=secs.indexOf(e.target);
+        links.forEach(function(l,j){l.classList.toggle("on",j===i);});
+      });
+    },{rootMargin:"-40% 0px -55% 0px"});
+    secs.forEach(function(s){if(s)io.observe(s);});
+  })();
+
   /* ---------- 2. Navegação lateral (swipe) ---------- */
   var main=document.getElementById("conteudo");
   // A animação de chegada sai de cena ao terminar, para não brigar com o arrasto.
@@ -48,6 +64,8 @@
       seen[k]=1;
       pages.push({key:k,url:a.href.split("#")[0],label:label});
     }
+    // /pablo/ é um mini-site à parte: sem swipe nem atalhos entre páginas.
+    if(document.querySelector(".kbar-pablo")) return;
     if(brand) add(brand,"Início");
     [].forEach.call(document.querySelectorAll(".knav a"),function(a){add(a,a.textContent.trim());});
     var me=clean(location.href);
