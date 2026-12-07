@@ -27,7 +27,7 @@ Abra http://localhost:8000. Use um servidor; abrir o arquivo direto (`file://`) 
 
 - **Menu global** (`header.kbar`): igual em todas as páginas da Kithara, com `Eventos · Cases · Tecnologia · Palestras · Sobre` e o botão dourado **Pedir proposta**. A página atual leva `aria-current="page"`. No celular, a marca, o botão e o tema ficam na primeira linha e o menu na segunda (rola na horizontal se faltar espaço); no desktop tudo fica numa linha. Para mudar um item, troque o bloco `<nav class="knav">` em **todas** as páginas (substituir em todos os arquivos).
 - **Navegação lateral** (`assets/js/site.js`): nas páginas principais (Início · Cases · Tecnologia · Sobre, na ordem do menu; o /pablo/ fica de fora) dá para deslizar o dedo para os lados e trocar de página, com transição. No fim de cada uma aparecem os atalhos "anterior / próxima". O gesto não dispara em menus, filtros e carrosséis que já rolam na horizontal, nem perto das bordas da tela (gesto de voltar do navegador).
-- **Fluidez**: blocos surgem ao rolar, barra de progresso de leitura no topo e leve parallax na lira, nas musas e nos numerais (seção 15 do CSS). Com "reduzir movimento" ligado no sistema, nada anima.
+- **Fluidez**: sem efeito de blocos surgindo ao rolar (decisão de 07/12/2026: parecia feito por IA); barra de progresso de leitura no topo e leve parallax na lira, nas musas e nos numerais (seção 15 do CSS). Com "reduzir movimento" ligado no sistema, nada anima.
 - **Índice interno** (`div.ktoc > nav.ktabs`): só nas páginas longas (`/pablo/` e `/materiais/*`), logo abaixo do menu global e com o rótulo "Nesta página". `site.js` acende a seção visível quando o índice tem `data-spy`.
 
 ## Onde editar

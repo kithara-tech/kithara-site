@@ -3,8 +3,8 @@
    2. Navegação lateral: deslizar o dedo para os lados troca de página na ordem
       do menu (Início · Cases · Tecnologia · Sobre · Pablo), com transição e,
       no fim de cada página, os atalhos "anterior / próxima".
-   3. Fluidez: blocos que surgem ao rolar, barra de progresso de leitura e um
-      leve parallax nas musas e numerais.
+   3. Fluidez: barra de progresso de leitura e um leve parallax nas musas e
+      numerais. O conteúdo não "surge" ao rolar: está sempre na tela.
    Todo o conteúdo funciona sem este script, e com "reduzir movimento" ligado
    nada se mexe (a navegação lateral continua, sem animação). */
 (function(){
@@ -194,29 +194,6 @@
   // 3a. Barra de progresso de leitura no topo.
   var bar=document.querySelector(".kbar"), prog=null;
   if(bar){prog=document.createElement("div");prog.className="kprog";prog.setAttribute("aria-hidden","true");bar.appendChild(prog);}
-
-  // 3b. Blocos surgem ao entrar na tela (os que já estão visíveis ficam como estão).
-  var SEL=".sechead,.panel,.phead .wrap > *,.offers > *,.reels > *,.facts > *,.rows > a,figure,.kpromo,.matlist > *,dl.kv,.sec .body > :not(.offers):not(.reels):not(.facts):not(.rows):not(.matlist),.kpager .wrap";
-  var vh=window.innerHeight, list=[];
-  [].forEach.call(main.querySelectorAll(SEL),function(el){
-    if(el.closest(".hero")) return;
-    if(el.parentElement&&el.parentElement.closest(".rv")) return;
-    if(el.getBoundingClientRect().top<vh*.92) return;
-    el.classList.add("rv");list.push(el);
-  });
-  list.forEach(function(el){
-    var sib=0,s=el.previousElementSibling;
-    while(s&&sib<5){if(s.classList.contains("rv")) sib++; else break; s=s.previousElementSibling;}
-    if(sib) el.style.setProperty("--rvd",(sib*.07)+"s");
-  });
-  var rio=new IntersectionObserver(function(es){
-    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");rio.unobserve(e.target);}});
-  },{rootMargin:"0px 0px -8% 0px",threshold:.08});
-  list.forEach(function(el){rio.observe(el);});
-  // Se a pessoa pular direto para uma âncora, nada fica escondido acima dela.
-  window.addEventListener("hashchange",function(){setTimeout(function(){
-    list.forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight) el.classList.add("in");});
-  },400);});
 
   // 3c. Parallax leve: lira do topo, musas e numerais.
   var px=[].slice.call(document.querySelectorAll(".hero .lyre,.sechead .muse-img,.sechead .numeral"));
