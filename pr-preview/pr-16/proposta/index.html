@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../assets/js/tema.js?v=0bc0cd8"></script>
+<title>Proposta de conversa · Kithara</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Uma proposta curta de parceria da Kithara, agência de eventos musicais que usa tecnologia na música.">
+<meta name="theme-color" content="#F4F0E8">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Kithara · Eventos musicais">
+<meta property="og:title" content="Uma proposta de conversa da Kithara">
+<meta property="og:description" content="Uma análise rápida do seu negócio e três formas de trabalharmos juntos. Escolha um horário e conversamos.">
+<meta property="og:image" content="https://kitharatech.com/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/kithara.css?v=0bc0cd8">
+<style>
+/* /proposta/: página curta, uma por negócio (?p=slug), dados em dados.js */
+.pp-sec{padding:28px 0;border-bottom:1px solid var(--line)}
+.pp-sec:last-of-type{border-bottom:0}
+.pp-sec .h2{font-size:clamp(26px,7vw,36px)}
+.pp-list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+.pp-list li{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:12px 14px;font-size:15px;line-height:1.5}
+.pp-src{margin-top:10px;font-size:12px;color:var(--muted)}
+.pp-ideas{display:grid;gap:10px;margin-top:14px;counter-reset:i}
+.pp-idea{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;padding:14px;display:grid;gap:4px}
+.pp-idea b{font:700 18px/1.2 var(--serif)}
+.pp-idea b::before{counter-increment:i;content:counter(i,upper-roman) " · ";font:700 13px var(--display);color:var(--goldtext);letter-spacing:.1em}
+.pp-idea span{font-size:14px;color:var(--muted);line-height:1.5}
+.pp-who{display:grid;gap:10px;margin-top:12px;font-size:15px}
+.pp-slots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.pp-slot{min-height:48px;border:1px solid var(--line);background:var(--card);border-radius:4px;font:600 14px var(--body);color:var(--ink);cursor:pointer;padding:6px 8px}
+.pp-slot[aria-pressed="true"]{border-color:var(--gold);background:var(--soft);box-shadow:inset 0 0 0 1px var(--gold)}
+.pp-go{display:grid;gap:8px;margin-top:14px}
+.pp-note{font-size:13px;color:var(--muted);margin-top:10px}
+.pp-chip{display:inline-block;font:700 11px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--goldtext);border:1px solid var(--line);border-radius:2px;padding:7px 9px;background:var(--card)}
+@media (min-width:1024px){.pp-ideas{grid-template-columns:repeat(3,1fr)}.pp-slots{grid-template-columns:repeat(5,1fr)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="kbar">
+  <div class="in">
+    <a class="brandlink" href="../"><svg class="emb" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><circle class="g" cx="50" cy="50" r="46" stroke-width="3"/><path class="i" d="M36 74 C26 60 25 42 31 28 M64 74 C74 60 75 42 69 28" stroke-width="5"/><path class="g" d="M26 30 H74" stroke-width="5"/><path class="i" d="M33 76 H67" stroke-width="5"/><path class="i" d="M44 33 V73 M50 33 V73 M56 33 V73" stroke-width="2.6"/></g></svg><span class="nm"><b>ΚΙΘΑΡΑ</b><span>Eventos musicais</span></span><span class="sr"> · página inicial</span></a>
+    <nav class="knav" aria-label="Menu principal"><a href="../#eventos">Eventos</a><a href="../cases/">Cases</a><a href="../tecnologia/">Tecnologia</a><a href="../#palestras">Palestras</a><a href="../sobre/">Sobre</a></nav>
+    <a class="btn solid kcta" href="#call">Marcar call</a>
+    <button class="mode" id="mode" type="button" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span class="ml">Escuro</span></button>
+  </div>
+</header>
+<div class="meander" aria-hidden="true"></div>
+
+<main id="conteudo">
+<header class="phead">
+  <div class="wrap">
+    <p class="eyebrow">Proposta de conversa</p>
+    <h1>Kithara <span class="goldtext">×</span> <span id="pp-nome">você</span></h1>
+    <p class="lead" id="pp-lead">Uma análise rápida do seu negócio e três formas de trabalharmos juntos.</p>
+    <p><span class="pp-chip" id="pp-tipo">Kithara</span></p>
+    <div class="cta"><a class="btn solid" href="#call">Escolher um horário</a></div>
+  </div>
+</header>
+
+<section class="pp-sec" id="vimos"><div class="wrap">
+  <p class="eyebrow">I · O que vimos</p>
+  <h2 class="h2">O que observamos <em>sobre vocês</em></h2>
+  <ul class="pp-list" id="pp-obs"></ul>
+  <p class="pp-src" id="pp-src">Fonte: dados públicos do Google Maps consultados em 29/11/2026. Se algo estiver desatualizado, corrigimos na conversa.</p>
+</div></section>
+
+<section class="pp-sec" id="juntos"><div class="wrap">
+  <p class="eyebrow">II · Como trabalhar juntos</p>
+  <h2 class="h2">Três caminhos <em>possíveis</em></h2>
+  <div class="pp-ideas" id="pp-ideias"></div>
+</div></section>
+
+<section class="pp-sec" id="quem"><div class="wrap">
+  <p class="eyebrow">III · Quem somos</p>
+  <h2 class="h2">Música ao vivo, <em>com tecnologia</em></h2>
+  <div class="pp-who">
+    <p>A Kithara é uma agência de eventos musicais de São Paulo e região, com operação também em Minas Gerais e no Rio de Janeiro: entregamos banda completa e ensaiada, com som e logística, para eventos de empresa e festas.</p>
+    <p>Por trás está o Pablo Carvalho, estudante de Engenharia de Computação no ITA e músico há 13 anos. Usamos tecnologia nos nossos próprios eventos, como um bot que já testamos para organizar os ensaios das bandas, e fazemos o mesmo para outros negócios da música.</p>
+    <p><a href="../">Conheça o site</a> · <a href="../tecnologia/">Tecnologia para a música</a> · <a href="../cases/">Case ThanatoFest</a></p>
+  </div>
+</div></section>
+
+<section class="pp-sec" id="call"><div class="wrap">
+  <p class="eyebrow">IV · Vamos conversar</p>
+  <h2 class="h2">Uma call de <em>20 minutos</em></h2>
+  <p class="lead" id="pp-call-lead">Escolha um horário que funcione para vocês. O Pablo confirma em seguida.</p>
+  <div id="pp-agenda"></div>
+</div></section>
+</main>
+
+<footer class="kfoot">
+  <div class="meander" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav aria-label="Páginas do site">
+      <a href="../">Início</a>
+      <a href="../cases/">Cases</a>
+      <a href="../tecnologia/">Tecnologia</a>
+      <a href="../#palestras">Palestras</a>
+      <a href="../sobre/">Sobre</a>
+    </nav>
+    <nav class="social" aria-label="Contato">
+      <a href="https://wa.me/5512991745185?text=Oi%21%20Vi%20o%20site%20da%20Kithara%20e%20queria%20conversar.">WhatsApp</a>
+      <a href="mailto:pablocnsantos2@gmail.com">E-mail</a>
+      <a href="https://www.instagram.com/pablocarvalhosm/">Instagram</a>
+      <a href="https://www.linkedin.com/in/pablo-carvalho-pcns8896">LinkedIn</a>
+    </nav>
+    <p class="kfoot-pablo"><a href="../pablo/">Conheça o Pablo, o founder: shows, aulas de música e criação →</a></p>
+    <p class="fine">ΚΙΘΑΡΑ · AGÊNCIA DE EVENTOS MUSICAIS<br>PABLO CARVALHO · FOUNDER<br>SÃO PAULO · MINAS GERAIS · RIO DE JANEIRO</p>
+  </div>
+</footer>
+<script src="dados.js"></script>
+<script>
+(function(){
+  var WA = "5512991745185", MAIL = "pablocnsantos2@gmail.com";
+  var slug = (new URLSearchParams(location.search).get("p") || "").toLowerCase();
+  var d = (window.KTH_PROPOSTAS || {})[slug];
+  var $ = function(id){ return document.getElementById(id); };
+  var el = function(tag, txt){ var e = document.createElement(tag); if (txt) e.textContent = txt; return e; };
+  var nome = d ? d.n : "";
+
+  if (d) {
+    document.title = "Kithara × " + d.n + " · Proposta de conversa";
+    $("pp-nome").textContent = d.n;
+    $("pp-tipo").textContent = d.t + " · " + d.b;
+    $("pp-lead").textContent = "Olhamos o que é público sobre " + d.n + " e pensamos em três formas de trabalharmos juntos.";
+    d.obs.forEach(function(o){ $("pp-obs").appendChild(el("li", o)); });
+    d.ideias.forEach(function(i){
+      var c = el("div"); c.className = "pp-idea";
+      c.appendChild(el("b", i[0])); c.appendChild(el("span", i[1]));
+      $("pp-ideias").appendChild(c);
+    });
+  } else {
+    $("pp-obs").appendChild(el("li", "Esta proposta é personalizada e o link parece incompleto. Fale com a gente e enviamos a sua."));
+    $("pp-src").hidden = true;
+    [["Música ao vivo nos seus eventos","Duo, trio ou banda completa, ensaiada, com som e logística."],
+     ["Indicação cruzada","Indicamos clientes uns aos outros quando faz sentido."],
+     ["Tecnologia para a música","Agenda, reservas, orçamentos e bots de WhatsApp para negócios da música."]].forEach(function(i){
+      var c = el("div"); c.className = "pp-idea"; c.appendChild(el("b", i[0])); c.appendChild(el("span", i[1])); $("pp-ideias").appendChild(c);
+    });
+  }
+
+  var box = $("pp-agenda");
+  var quem = nome ? " (" + nome + ")" : "";
+  if (window.KTH_AGENDA) {
+    var a = el("a", "Abrir a agenda do Pablo"); a.className = "btn solid"; a.href = window.KTH_AGENDA; a.target = "_blank"; a.rel = "noopener";
+    var g = el("div"); g.className = "pp-go"; g.appendChild(a); box.appendChild(g);
+    box.appendChild(Object.assign(el("p", "A agenda mostra só os horários livres e envia o convite por e-mail para os dois."), {className:"pp-note"}));
+  } else {
+    var slots = el("div"); slots.className = "pp-slots"; slots.setAttribute("role","group"); slots.setAttribute("aria-label","Horários disponíveis");
+    var escolhido = "";
+    var wa = el("a", "Confirmar pelo WhatsApp"); wa.className = "btn solid";
+    var mail = el("a", "Confirmar por e-mail"); mail.className = "btn line";
+    function atualiza(){
+      var h = escolhido ? "Prefiro " + escolhido + "." : "Qual horário fica bom?";
+      var txt = "Oi Pablo! Vi a proposta da Kithara" + quem + " e quero marcar a call de 20 min. " + h;
+      wa.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(txt);
+      mail.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent("Call com a Kithara" + quem) + "&body=" + encodeURIComponent(txt + "\n\nNome:\nMelhor contato:");
+    }
+    (window.KTH_SLOTS || []).forEach(function(s){
+      var b = el("button", s); b.type = "button"; b.className = "pp-slot"; b.setAttribute("aria-pressed","false");
+      b.addEventListener("click", function(){
+        slots.querySelectorAll(".pp-slot").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+        b.setAttribute("aria-pressed","true"); escolhido = s; atualiza();
+      });
+      slots.appendChild(b);
+    });
+    box.appendChild(slots);
+    var go = el("div"); go.className = "pp-go"; go.appendChild(wa); go.appendChild(mail); box.appendChild(go);
+    box.appendChild(Object.assign(el("p", "Toque num horário e confirme. Nenhum serve? Mande uma sugestão que a gente encaixa."), {className:"pp-note"}));
+    atualiza();
+  }
+})();
+</script>
+<script src="../assets/js/site.js?v=0bc0cd8" defer></script>
+</body>
+</html>
