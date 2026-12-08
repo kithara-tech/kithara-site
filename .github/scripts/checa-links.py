@@ -11,7 +11,7 @@ from urllib.parse import urlsplit, unquote
 
 RAIZ = Path(__file__).resolve().parents[2]
 PUBLICADO = ["index.html", "cases", "tecnologia", "sobre", "pablo", "materiais",
-             "investidores", "proposta", "assets"]
+             "investidores", "proposta", "nova", "assets"]
 ATRIB = re.compile(r'''(?:href|src|poster)\s*=\s*["']([^"']+)["']''', re.I)
 
 def paginas():
