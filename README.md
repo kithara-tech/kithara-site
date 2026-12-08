@@ -4,7 +4,7 @@ Site da Kithara (B2B: eventos para empresas, tecnologia, palestras e workshops p
 
 | Rota | Arquivo | O que é |
 |---|---|---|
-| `/` | `index.html` | Home da agência: abertura, o que fazemos, case, como trabalhamos, próximo festival, tecnologia, founder e contato (palestras ficam em `/palestras/`) |
+| `/` | `index.html` | Home da agência: abertura com a cena do evento, a noite (I), por que a Kithara (II, operação e founder), formatos com ficha técnica em abas (III), case (IV) e contato. Palestras ficam em `/palestras/`, tecnologia em `/tecnologia/`, próximo festival no fim de `/cases/` |
 | `/cases/` | `cases/index.html` | Case ThanatoFest: ficha do evento, artistas e vídeos ao vivo com filtro |
 | `/tecnologia/` | `tecnologia/index.html` | Oferta de tecnologia para negócios da música |
 | `/palestras/` | `palestras/index.html` | Palestras e workshops para empresas, escolas e universidades (temas, formatos e contato). Página própria no menu e na navegação lateral |
@@ -27,7 +27,7 @@ Abra http://localhost:8000. Use um servidor; abrir o arquivo direto (`file://`) 
 ## Navegação
 
 - **Menu global** (`header.kbar`): igual em todas as páginas da Kithara, com `Eventos · Cases · Tecnologia · Palestras · Sobre` e o botão dourado **Pedir proposta**. A página atual leva `aria-current="page"`. No celular, a marca, o botão e o tema ficam na primeira linha e o menu na segunda (rola na horizontal se faltar espaço); no desktop tudo fica numa linha. Para mudar um item, troque o bloco `<nav class="knav">` em **todas** as páginas (substituir em todos os arquivos).
-- **Navegação lateral** (`assets/js/site.js`): nas páginas principais (Início · Cases · Tecnologia · Palestras · Sobre, na ordem do menu; todo item do menu é uma página própria, nunca uma âncora da home; o /pablo/ fica de fora) dá para deslizar o dedo para os lados e trocar de página, com transição. No fim de cada uma aparecem os atalhos "anterior / próxima". O gesto não dispara em menus, filtros e carrosséis que já rolam na horizontal, nem perto das bordas da tela (gesto de voltar do navegador).
+- **Navegação lateral** (`assets/js/site.js`): o conteúdo acompanha o dedo 1:1 e a página vizinha entra pela borda como uma folha; ao soltar, decide pela distância ou pela velocidade. As páginas vizinhas são pré-carregadas (prerender no Chrome, prefetch nos outros), então a troca é instantânea. nas páginas principais (Início · Cases · Tecnologia · Palestras · Sobre, na ordem do menu; todo item do menu é uma página própria, nunca uma âncora da home; o /pablo/ fica de fora) dá para deslizar o dedo para os lados e trocar de página, com transição. No fim de cada uma aparecem os atalhos "anterior / próxima". O gesto não dispara em menus, filtros e carrosséis que já rolam na horizontal, nem perto das bordas da tela (gesto de voltar do navegador).
 - **Fluidez**: sem efeito de blocos surgindo ao rolar (decisão de 07/12/2026: parecia feito por IA); barra de progresso de leitura no topo e leve parallax na lira, nas musas e nos numerais (seção 15 do CSS). Com "reduzir movimento" ligado no sistema, nada anima.
 - **Índice interno** (`div.ktoc > nav.ktabs`): só nas páginas longas (`/pablo/` e `/materiais/*`), logo abaixo do menu global e com o rótulo "Nesta página". `site.js` acende a seção visível quando o índice tem `data-spy`.
 
