@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../assets/js/tema.js"></script>
+<title>Kithara · A música do seu evento, sem você precisar pensar nela</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Agência de eventos musicais para empresas em São Paulo e região, MG e RJ. Um responsável do briefing ao último acorde: banda ensaiada, som, cronograma e operação do dia.">
+<meta name="theme-color" content="#F4F0E8">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/kithara.css">
+<style>
+/* Só desta versão de teste (/nova/). Se ela virar a home, mover para o kithara.css. */
+.testbar{background:var(--deep);color:var(--ondeep);font:600 13px/1.4 var(--body);padding:10px 16px;text-align:center}
+.testbar a{color:var(--gold2);text-decoration:underline}
+.scene{display:grid;gap:10px;margin-top:6px}
+.scene .moment{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px}
+.scene .hr{font:700 15px/1.2 var(--display);color:var(--goldtext);letter-spacing:.06em;padding-top:2px}
+.scene b{display:block;font:700 19px/1.2 var(--serif);color:var(--ink)}
+.scene span{font-size:15px;color:var(--muted);line-height:1.45}
+.vs{display:grid;gap:8px}
+.vs .row{display:grid;gap:4px;padding:12px 0;border-top:1px solid var(--line)}
+.vs .row:first-child{border-top:0;padding-top:0}
+.vs .them{font-size:14px;color:var(--muted)}
+.vs .us{font-size:15px;color:var(--ink);font-weight:600}
+.ptabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-top:4px;-webkit-overflow-scrolling:touch}
+.ptabs button{flex:0 0 auto;min-height:44px;padding:0 16px;border:1px solid var(--gold);border-radius:999px;background:var(--card);color:var(--ink);font:600 14px var(--body);cursor:pointer}
+.ptabs button[aria-selected="true"]{background:var(--deep);color:var(--ondeep);border-color:var(--deep)}
+.ficha{display:grid;gap:0;margin:0}
+.ficha div{display:grid;grid-template-columns:118px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line)}
+.ficha div:first-child{border-top:0}
+.ficha dt{font:700 11px/1.5 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--goldtext)}
+.ficha dd{margin:0;font-size:15px;color:var(--ink);line-height:1.45}
+.ppanel[hidden]{display:none}
+@media (min-width:1024px){.scene{grid-template-columns:repeat(3,1fr)}.scene .moment{grid-template-columns:1fr}.ficha div{grid-template-columns:180px 1fr}}
+</style>
+</head>
+<body>
+<div class="testbar">Versão de teste da home · <a href="../">ver a versão atual</a></div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="kbar">
+  <div class="in">
+    <a class="brandlink" href="../"><svg class="emb" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><circle class="g" cx="50" cy="50" r="46" stroke-width="3"/><path class="i" d="M36 74 C26 60 25 42 31 28 M64 74 C74 60 75 42 69 28" stroke-width="5"/><path class="g" d="M26 30 H74" stroke-width="5"/><path class="i" d="M33 76 H67" stroke-width="5"/><path class="i" d="M44 33 V73 M50 33 V73 M56 33 V73" stroke-width="2.6"/></g></svg><span class="nm"><b>ΚΙΘΑΡΑ</b><span>Eventos musicais</span></span><span class="sr"> · página inicial</span></a>
+    <nav class="knav" aria-label="Menu principal"><a href="#cena">O evento</a><a href="#diferente">Por que nós</a><a href="#ficha">Formatos</a><a href="../cases/">Cases</a><a href="../sobre/">Sobre</a></nav>
+    <a class="btn solid kcta" href="https://tally.so/r/ArBAZB">Pedir proposta</a>
+    <button class="mode" id="mode" type="button" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span class="ml">Escuro</span></button>
+  </div>
+</header>
+<div class="meander" aria-hidden="true"></div>
+
+<main id="conteudo">
+<!-- ABERTURA: a cena primeiro (emoção), a promessa para quem contrata logo abaixo -->
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Kithara · agência de eventos musicais</p>
+    <h1>A música do seu evento, <span class="goldtext">sem você precisar pensar nela</span></h1>
+    <p class="sub">Às 21h a banda puxa aquele clássico e quem estava no canto, de crachá, chega perto do palco. Você está conversando com o seu time, não procurando o técnico de som.</p>
+    <ul class="facts-row" aria-label="Em resumo">
+      <li>Um responsável do briefing ao último acorde</li>
+      <li>Banda ensaiada sob direção musical</li>
+      <li>SP e região · MG · RJ</li>
+    </ul>
+    <div class="cta">
+      <a class="btn solid" href="https://tally.so/r/ArBAZB">Pedir proposta</a>
+      <a class="btn line" href="https://wa.me/5512991745185?text=Oi%21%20Vi%20o%20site%20da%20Kithara%20e%20quero%20m%C3%BAsica%20para%20um%20evento.%0AData%20e%20cidade%3A%20%0AP%C3%BAblico%20estimado%3A%20%0ATipo%20de%20evento%3A%20">Chamar no WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<!-- I A CENA (o desejo) -->
+<section class="sec" id="cena">
+  <div class="wrap">
+    <div class="sechead">
+      <span class="numeral goldtext" aria-hidden="true">I</span>
+      <div>
+        <p class="eyebrow">A noite</p>
+        <h2 class="h2">Como a música <em>conduz o evento</em></h2>
+        <p class="muse"><b>TERPSÍCORE</b>a musa da festa e da dança</p>
+      </div>
+      <svg class="muse-img" viewBox="0 0 240 420" role="img" aria-label="Arte da Kithara: Terpsícore, com uma lira e fitas em movimento, em traço dourado dentro de um medalhão com meandro grego"><use href="../assets/img/musas/musas.svg#terpsicore"/></svg>
+    </div>
+    <div class="body">
+      <div class="scene">
+        <div class="moment"><span class="hr">19h</span><div><b>Recepção</b><span>Som na altura de conversa. As pessoas chegam, se cumprimentam e ninguém precisa gritar para ser ouvido.</span></div></div>
+        <div class="moment"><span class="hr">21h</span><div><b>O pico</b><span>O repertório sobe aos poucos, no tempo do público. Quando vem a música que todo mundo sabe, a pista enche sozinha.</span></div></div>
+        <div class="moment"><span class="hr">No dia seguinte</span><div><b>O que fica</b><span>O assunto no corredor é a festa, não o atraso, o microfone que falhou ou a banda que tocou alto demais no jantar.</span></div></div>
+      </div>
+      <div class="panel tint">
+        <span class="tag">E PARA QUEM CONTRATOU</span>
+        <h3>Você aproveita o evento que organizou</h3>
+        <p>Nenhum músico liga para você no dia. Cabo, passagem de som, horário de palco e hora extra se resolvem do nosso lado. Você fala com uma pessoa só, do primeiro contato até o último acorde.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- II POR QUE NÓS (o diferencial) -->
+<section class="sec" id="diferente">
+  <div class="wrap">
+    <div class="sechead">
+      <span class="numeral goldtext" aria-hidden="true">II</span>
+      <div>
+        <p class="eyebrow">Por que a Kithara</p>
+        <h2 class="h2">Músico bom tem muito. <em>O que falha é a operação.</em></h2>
+        <p class="muse"><b>URÂNIA</b>a musa da ciência e dos astros</p>
+      </div>
+      <svg class="muse-img" viewBox="0 0 240 420" role="img" aria-label="Arte da Kithara: Urânia, com o globo celeste, estrelas e a vareta, em traço dourado dentro de um medalhão com meandro grego"><use href="../assets/img/musas/musas.svg#urania"/></svg>
+    </div>
+    <div class="body">
+      <p class="lead">Quase toda empresa de música promete músicos experientes, repertório variado e equipamento próprio. O que estraga a noite costuma ser outra coisa: a banda que não sabia o que tocar, o horário que ninguém confirmou, o problema que aparece no dia sem um dono.</p>
+      <div class="panel">
+        <div class="vs">
+          <div class="row"><span class="them">O comum: você negocia com cada músico e com o som</span><span class="us">Na Kithara: uma pessoa responde por tudo, com escopo por escrito</span></div>
+          <div class="row"><span class="them">O comum: a banda se encontra no dia</span><span class="us">Na Kithara: banda ensaiada sob direção musical, com agenda e presença dos ensaios registradas no nosso sistema</span></div>
+          <div class="row"><span class="them">O comum: o repertório é surpresa</span><span class="us">Na Kithara: vocês aprovam o repertório e os momentos da noite antes</span></div>
+          <div class="row"><span class="them">O comum: cronograma na cabeça de alguém</span><span class="us">Na Kithara: cronograma do dia fechado e compartilhado, com montagem e passagem de som antes dos convidados chegarem</span></div>
+        </div>
+      </div>
+      <div class="panel deep">
+        <span class="tag">QUEM RESPONDE PELO SEU EVENTO</span>
+        <h3>Pablo Carvalho, founder</h3>
+        <p>Músico há 13 anos e estudante de Engenharia da Computação no ITA. Trata cada evento como um projeto de engenharia: escopo, cronograma e riscos mapeados antes, e ele mesmo no palco e na operação do dia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- III FICHA TÉCNICA (a razão) — por formato, em abas -->
+<section class="sec" id="ficha">
+  <div class="wrap">
+    <div class="sechead">
+      <span class="numeral goldtext" aria-hidden="true">III</span>
+      <div>
+        <p class="eyebrow">Formatos</p>
+        <h2 class="h2">O que vem <em>em cada formato</em></h2>
+        <p class="muse"><b>EUTERPE</b>a musa da música</p>
+      </div>
+      <svg class="muse-img" viewBox="0 0 240 420" role="img" aria-label="Arte da Kithara: Euterpe, com o aulos, a flauta dupla grega, em traço dourado dentro de um medalhão com meandro grego"><use href="../assets/img/musas/musas.svg#euterpe"/></svg>
+    </div>
+    <div class="body">
+      <div class="ptabs" role="tablist" aria-label="Formatos">
+        <button type="button" role="tab" id="t-duo" aria-controls="p-duo" aria-selected="true">Duo voz e violão</button>
+        <button type="button" role="tab" id="t-banda" aria-controls="p-banda" aria-selected="false">Banda completa</button>
+        <button type="button" role="tab" id="t-evento" aria-controls="p-evento" aria-selected="false">Evento completo</button>
+      </div>
+
+      <div class="panel ppanel" id="p-duo" role="tabpanel" aria-labelledby="t-duo">
+        <h3>Duo voz e violão</h3>
+        <p>Para jantar, confraternização e recepção: presença ao vivo sem tomar conta do ambiente.</p>
+        <dl class="ficha">
+          <div><dt>No palco</dt><dd>Cantora e o Pablo no violão e voz</dd></div>
+          <div><dt>Duração</dt><dd>3 horas de música, em blocos combinados com vocês</dd></div>
+          <div><dt>Repertório</dt><dd>MPB, pop, rock, samba e bossa; lista enviada para aprovação antes do evento</dd></div>
+          <div><dt>Som</dt><dd>Incluso, dimensionado para o espaço</dd></div>
+          <div><dt>No dia</dt><dd>Montagem e passagem de som antes da chegada dos convidados</dd></div>
+        </dl>
+      </div>
+
+      <div class="panel ppanel" id="p-banda" role="tabpanel" aria-labelledby="t-banda" hidden>
+        <h3>Banda completa</h3>
+        <p>Para festa de fim de ano, convenção e premiação: a noite que precisa de pista.</p>
+        <dl class="ficha">
+          <div><dt>No palco</dt><dd>Voz e banda, com formação definida pelo estilo e pelo porte do evento</dd></div>
+          <div><dt>Direção</dt><dd>Direção musical do Pablo, com ensaios antes do evento</dd></div>
+          <div><dt>Duração</dt><dd>3 horas de música, em blocos combinados com vocês</dd></div>
+          <div><dt>Repertório</dt><dd>Rock, pop, samba, pagode, forró e MPB; momentos da noite aprovados antes</dd></div>
+          <div><dt>Som</dt><dd>Incluso, com o complemento que o espaço pedir</dd></div>
+          <div><dt>No dia</dt><dd>Montagem, passagem de som e um responsável da Kithara com a banda</dd></div>
+        </dl>
+      </div>
+
+      <div class="panel ppanel" id="p-evento" role="tabpanel" aria-labelledby="t-evento" hidden>
+        <h3>Evento completo</h3>
+        <p>Quando a música é o centro do evento: nós montamos tudo em volta dela.</p>
+        <dl class="ficha">
+          <div><dt>Concepção</dt><dd>Formato, estilo e roteiro da noite para o público da empresa</dd></div>
+          <div><dt>Atrações</dt><dd>Nossas formações ou curadoria e contratação de outros artistas</dd></div>
+          <div><dt>Estrutura</dt><dd>Som, palco e fornecedores, com escopo por escrito</dd></div>
+          <div><dt>Cronograma</dt><dd>Fechado e compartilhado com vocês antes do dia</dd></div>
+          <div><dt>No dia</dt><dd>Operação completa: horários, passagem de som e gestão dos artistas</dd></div>
+        </dl>
+      </div>
+
+      <div class="panel tint">
+        <h3>Em todos os formatos</h3>
+        <ul class="list">
+          <li><b>Um ponto de contato</b> do primeiro contato ao fim do evento</li>
+          <li><b>Escopo e contrato por escrito</b>, com nota fiscal</li>
+          <li><b>Agenda:</b> sexta à noite, sábado e domingo o dia todo; noites de semana sob consulta</li>
+          <li><b>À parte:</b> transporte e logística, combinados na proposta</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IV PROVA (curta e honesta) -->
+<section class="sec" id="prova">
+  <div class="wrap">
+    <div class="sechead">
+      <span class="numeral goldtext" aria-hidden="true">IV</span>
+      <div>
+        <p class="eyebrow">Cases</p>
+        <h2 class="h2">O que <em>já subiu ao palco</em></h2>
+        <p class="muse"><b>TÁLIA</b>a musa da festa</p>
+      </div>
+      <svg class="muse-img" viewBox="0 0 240 420" role="img" aria-label="Arte da Kithara: Tália, com a máscara cômica coroada de hera, em traço dourado dentro de um medalhão com meandro grego"><use href="../assets/img/musas/musas.svg#talia"/></svg>
+    </div>
+    <div class="body">
+      <div class="panel">
+        <span class="tag">CASE · OUT/2026</span>
+        <h3>ThanatoFest, no ITA</h3>
+        <p>Festival de 7 atrações para a comunidade do ITA, co-organizado pelo Pablo: marketing, contratação e logística do som, e dois sets no palco.</p>
+        <a class="strip" href="../cases/#aovivo" aria-label="Ver os vídeos do ThanatoFest">
+          <img loading="lazy" alt="Rina cantando no ThanatoFest" src="../assets/posters/IMG_0635.jpg" width="720" height="1280">
+          <img loading="lazy" alt="Banda instrumental tocando no ThanatoFest" src="../assets/posters/IMG_0652.jpg" width="720" height="1280">
+          <img loading="lazy" alt="Rina cantando no ThanatoFest" src="../assets/posters/IMG_0620.jpg" width="720" height="1280">
+        </a>
+        <a class="mat" href="../cases/"><div><b>Ver o case com os vídeos</b><span>Atrações, papel na organização e apresentações ao vivo</span></div><span aria-hidden="true">→</span></a>
+      </div>
+      <!-- PENDENTE: depoimento autorizado de quem contratou (nome, cargo). Entra aqui quando existir. -->
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contact-sec" id="contato">
+  <div class="meander" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow">Contato</p>
+    <h2 class="h2">Conta a data, <em>a gente cuida do resto</em></h2>
+    <p class="lead">O briefing leva 2 minutos e já chega com o que precisamos para montar a proposta.</p>
+    <div class="cta">
+      <a class="btn solid" href="https://tally.so/r/ArBAZB">Preencher o briefing</a>
+      <a class="btn line" href="https://wa.me/5512991745185?text=Oi%21%20Vi%20o%20site%20da%20Kithara%20e%20quero%20m%C3%BAsica%20para%20um%20evento.%0AData%20e%20cidade%3A%20%0AP%C3%BAblico%20estimado%3A%20%0ATipo%20de%20evento%3A%20">Chamar no WhatsApp</a>
+    </div>
+    <div class="rows">
+      <a href="mailto:pablocnsantos2@gmail.com"><span><b>E-mail</b><small>pablocnsantos2@gmail.com</small></span><span aria-hidden="true">→</span></a>
+      <a href="https://wa.me/5512991745185?text=Oi%21%20Vi%20o%20site%20da%20Kithara%20e%20quero%20m%C3%BAsica%20para%20um%20evento."><span><b>WhatsApp</b><small>(12) 99174-5185</small></span><span aria-hidden="true">→</span></a>
+      <a href="https://www.instagram.com/pablocarvalhosm/"><span><b>Instagram</b><small>@pablocarvalhosm</small></span><span aria-hidden="true">→</span></a>
+      <a href="https://www.linkedin.com/in/pablo-carvalho-pcns8896"><span><b>LinkedIn</b><small>pablo-carvalho-pcns8896</small></span><span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="kfoot">
+  <div class="meander" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav aria-label="Páginas do site">
+      <a href="../">Início</a>
+      <a href="../cases/">Cases</a>
+      <a href="../tecnologia/">Tecnologia</a>
+      <a href="../sobre/">Sobre</a>
+    </nav>
+    <p class="kfoot-pablo"><a href="../pablo/">Conheça o Pablo, o founder: shows, aulas de música e criação →</a></p>
+    <p class="fine">ΚΙΘΑΡΑ · AGÊNCIA DE EVENTOS MUSICAIS<br>PABLO CARVALHO · FOUNDER<br>SÃO PAULO · MINAS GERAIS · RIO DE JANEIRO</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.ptabs [role=tab]'));
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(o){
+        var on=o===t;
+        o.setAttribute('aria-selected',on);
+        document.getElementById(o.getAttribute('aria-controls')).hidden=!on;
+      });
+    });
+  });
+})();
+</script>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

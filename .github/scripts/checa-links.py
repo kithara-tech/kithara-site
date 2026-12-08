@@ -10,8 +10,13 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
 RAIZ = Path(__file__).resolve().parents[2]
+<<<<<<< HEAD
 PUBLICADO = ["index.html", "cases", "tecnologia", "palestras", "sobre", "pablo", "materiais",
              "investidores", "proposta", "assets"]
+=======
+PUBLICADO = ["index.html", "cases", "tecnologia", "sobre", "pablo", "materiais",
+             "investidores", "proposta", "assets"]
+>>>>>>> 4def81aa69ca1a31829b1708f38f13e1b3dff030
 ATRIB = re.compile(r'''(?:href|src|poster)\s*=\s*["']([^"']+)["']''', re.I)
 
 def paginas():
