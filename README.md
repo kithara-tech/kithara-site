@@ -4,7 +4,7 @@ Site da Kithara (B2B: eventos para empresas, tecnologia, palestras e workshops p
 
 | Rota | Arquivo | O que é |
 |---|---|---|
-| `/` | `index.html` | Home da agência: abertura com a cena do evento, a noite (I), por que a Kithara (II, operação e founder), formatos com ficha técnica em abas (III), case (IV) e contato. Palestras ficam em `/palestras/`, tecnologia em `/tecnologia/`, próximo festival no fim de `/cases/` |
+| `/` | `index.html` | Home da agência: abertura com a cena do evento e o checklist do dia (exemplo), a noite (I), por que a Kithara (II, operação e founder), como funciona em 4 etapas com quem faz cada uma (III), formatos com ficha técnica em abas (IV), case (V), perguntas rápidas e contato. Palestras ficam em `/palestras/`, tecnologia em `/tecnologia/`, próximo festival no fim de `/cases/` |
 | `/cases/` | `cases/index.html` | Case ThanatoFest: ficha do evento, artistas e vídeos ao vivo com filtro |
 | `/tecnologia/` | `tecnologia/index.html` | Oferta de tecnologia para negócios da música |
 | `/palestras/` | `palestras/index.html` | Palestras e workshops para empresas, escolas e universidades (temas, formatos e contato). Página própria no menu e na navegação lateral |

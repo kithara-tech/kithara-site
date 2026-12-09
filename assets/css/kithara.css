@@ -691,3 +691,30 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
 .panel.deep .mat{color:var(--ink)}
 .panel.deep .mat b{color:var(--ink)}
 .panel.deep .mat span{color:var(--muted)}
+
+/* ---------- 17. Home: checklist do dia, como funciona, perguntas; chat do bot ---------- */
+.today{margin-top:22px;max-width:340px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
+.today-hd{display:flex;justify-content:space-between;align-items:baseline;font:700 11px/1 var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--goldtext);padding-bottom:10px;border-bottom:1px solid var(--line)}
+.today-hd small{font:500 11px/1 var(--body);letter-spacing:0;text-transform:none;color:var(--muted)}
+.today ul{list-style:none;margin:0;padding:0}
+.today li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:14px;color:var(--ink)}
+.today li:first-child{border-top:0}
+.today li i{font-style:normal;font-weight:700;color:var(--ok)}
+.today li.you{font-weight:600}
+.today li.you i{color:var(--goldtext)}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.flow li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.flow li:first-child{border-top:0;padding-top:0}
+.flow .n{font:700 34px/1 var(--display);color:var(--goldtext)}
+.flow li>div{display:grid;gap:4px}
+.flow b{font:700 21px/1.15 var(--serif);color:var(--ink)}
+.flow li>div>span:last-child{font-size:15px;color:var(--muted)}
+.flow .who{justify-self:start;font:700 10px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;padding:6px 8px;border:1px solid var(--line);border-radius:2px;color:var(--muted)}
+.flow .who.you{border-color:var(--gold);color:var(--goldtext)}
+.faq details{margin:0 0 8px}
+.faq details p{color:var(--muted);font-size:15px;margin:0}
+.wachat{display:grid;gap:6px;padding:12px;border-radius:6px;background:var(--bg2)}
+.wachat .m{margin:0;max-width:80%;padding:8px 11px;border-radius:10px;font-size:14px;line-height:1.35;color:var(--ink)}
+.wachat .bot{justify-self:start;background:var(--card);border-top-left-radius:2px}
+.wachat .me{justify-self:end;background:var(--ok-soft);border-top-right-radius:2px}
+.wachat small{justify-self:center;font-size:11px;color:var(--muted)}
