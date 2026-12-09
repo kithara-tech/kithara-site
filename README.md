@@ -4,7 +4,7 @@ Site da Kithara (B2B: eventos para empresas, tecnologia, palestras e workshops p
 
 | Rota | Arquivo | O que é |
 |---|---|---|
-| `/` | `index.html` | Home da agência: abertura com a cena do evento e o checklist do dia (exemplo), a noite (I), por que a Kithara (II, operação e founder), como funciona em 4 etapas com quem faz cada uma (III), formatos com ficha técnica em abas (IV), case (V), perguntas rápidas e contato. Palestras ficam em `/palestras/`, tecnologia em `/tecnologia/`, próximo festival no fim de `/cases/` |
+| `/` | `index.html` | Home da agência: abertura com a vitrine do case ThanatoFest, a noite (I), por que a Kithara (II, operação e founder), como funciona em 4 etapas com quem faz cada uma (III), formatos com ficha técnica em abas (IV), case (V), perguntas rápidas e contato. Palestras ficam em `/palestras/`, tecnologia em `/tecnologia/`, próximo festival no fim de `/cases/` |
 | `/cases/` | `cases/index.html` | Case ThanatoFest: ficha do evento, artistas e vídeos ao vivo com filtro |
 | `/tecnologia/` | `tecnologia/index.html` | Oferta de tecnologia para negócios da música |
 | `/palestras/` | `palestras/index.html` | Palestras e workshops para empresas, escolas e universidades (temas, formatos e contato). Página própria no menu e na navegação lateral |
@@ -14,7 +14,7 @@ Site da Kithara (B2B: eventos para empresas, tecnologia, palestras e workshops p
 | `/investidores/` | `investidores/index.html` | Página para investidores (não indexada, sem link no menu, enviada no privado). Só informação pública; números e condições vão pelo WhatsApp |
 | `/proposta/?p=<slug>` | `proposta/index.html` + `proposta/dados.js` | Proposta de conversa personalizada por negócio (não indexada). Dados em `dados.js`; o link da agenda vai em `KTH_AGENDA` |
 
-`_fontes/` guarda os protótipos aprovados (referência) e não é publicado. As rotas antigas `/portfolio/` e `/apresentacao/` foram absorvidas por `/cases/`, `/sobre/` e `/pablo/`.
+As rotas antigas `/portfolio/` e `/apresentacao/` foram absorvidas por `/cases/`, `/sobre/` e `/pablo/`.
 
 ## Rodar localmente
 
@@ -39,7 +39,7 @@ Abra http://localhost:8000. Use um servidor; abrir o arquivo direto (`file://`) 
 - **Dois públicos**: tudo o que é B2B fica nas páginas da Kithara; o que é pessoa física (aulas, mentoria, toque comigo, criação) fica no /pablo/. Os dois se ligam só por um link discreto (rodapé e /sobre/ de um lado, "Kithara ↗" e o bloco de evento para empresa do outro).
 - **Contatos**: WhatsApp `5512991745185`, `pablocnsantos2@gmail.com`, `@pablocarvalhosm` e o LinkedIn aparecem no contato da home, na área do Pablo e no rodapé (igual em todas). Para trocar algum, faça um "substituir em todos os arquivos".
 - **Mensagens do WhatsApp**: os links são `https://wa.me/5512991745185?text=<mensagem codificada>`. As da agência começam com "Oi! Vi o site da Kithara…"; as da área do Pablo, com "Oi Pablo!…". Para gerar uma nova, rode no console do navegador `encodeURIComponent("Oi! ...")`.
-- **Visual**: `assets/css/kithara.css` (tokens do tema claro Musageta e do escuro Bronze no topo; a seção 11 é o desktop ≥ 1024px). O tema fica em `assets/js/tema.js`: segue o sistema na primeira visita e salva a escolha em `localStorage("kth-mode")`.
+- **Visual**: `assets/css/kithara.css` (tokens do tema claro Musageta e do escuro Bronze no topo; a seção 11 é o desktop ≥ 1024px). O tema fica em `assets/js/tema.js`: abre sempre no claro; o botão do topo troca para o escuro e guarda a escolha só na visita (`sessionStorage("kth-mode")`).
 - **Mídia**: `assets/videos/`, `assets/posters/` (um `.jpg` por vídeo, mesmo nome) e `assets/audio/`.
 - **Compartilhamento**: `assets/og.png` (1200×630) e `assets/favicon.svg`. O domínio é `https://kitharatech.com/`: aparece no `canonical`, nas tags `og:`/`twitter:` de cada página, no `sitemap.xml` e no `robots.txt`. Se o domínio mudar, troque em todos esses lugares.
 
@@ -57,7 +57,6 @@ Os blocos de prova estão **comentados** no HTML com `<!-- PENDENTE: ... -->`, p
 | Hospedar no site a análise interativa de "Naquele Banco" e a ficha da Sala de Piano (hoje estão fora do site e aparecem como "EM BREVE") | `pablo/index.html` (Materiais) |
 | Link do canal no YouTube (hoje "YouTube · em breve", desativado) | `pablo/index.html` (Escute) |
 | Formulário de briefing próprio para eventos de empresa, se o `ArBAZB` (shows/patrocínio) não servir | `href` do botão "Pedir proposta" em todas as páginas |
-| Imagem de compartilhamento (`assets/og.png`) ainda diz "Pablo Carvalho · Kithara"; refazer com a marca da agência | `assets/og.png` |
 | Publicar os formulários do Tally (`ArBAZB`, `bZWKPe`, `kbNKq6`) | Tally |
 
 ## Deploy
@@ -68,7 +67,7 @@ Tudo automático:
 2. **Merge na main** → o mesmo workflow publica a raiz da `gh-pages`, e a Hostinger atualiza **https://kitharatech.com/**.
 3. **PR fechado** → o preview é apagado.
 
-A Hostinger tem auto-deploy da branch `gh-pages` (não da `main`): assim só vai para o ar o que o workflow monta (sem `_fontes/`, README ou `.github/`), com cache-busting.
+A Hostinger tem auto-deploy da branch `gh-pages` (não da `main`): assim só vai para o ar o que o workflow monta (sem README, LICENSE ou `.github/`), com cache-busting.
 
 Em cada deploy, o workflow acrescenta `?v=<commit>` aos CSS e JS de todas as páginas para driblar o cache. Como todos os caminhos são relativos, o site funciona na raiz e em subpasta.
 
