@@ -260,3 +260,25 @@
   window.addEventListener("resize",onScroll,{passive:true});
   frame();
 })();
+
+/* Abas (.ptabs): troca o painel visível; setas do teclado andam entre as abas. */
+(function(){
+  [].forEach.call(document.querySelectorAll(".ptabs"),function(list){
+    var tabs=[].slice.call(list.querySelectorAll("[role=tab]"));
+    function pick(t,focus){
+      tabs.forEach(function(o){
+        var on=o===t, p=document.getElementById(o.getAttribute("aria-controls"));
+        o.setAttribute("aria-selected",on?"true":"false"); o.tabIndex=on?0:-1;
+        if(p) p.hidden=!on;
+      });
+      if(focus) t.focus();
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener("click",function(){pick(t);});
+      t.addEventListener("keydown",function(e){
+        var d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;
+        if(d){e.preventDefault();pick(tabs[(i+d+tabs.length)%tabs.length],true);}
+      });
+    });
+  });
+})();
