@@ -1,7 +1,7 @@
 /* ==========================================================================
    Kithara · design system único do site
    Tema claro = Musageta (mármore e ouro) · tema escuro = Bronze.
-   Base: _fontes/kithara-base.css. Ajustes de contraste (AA) comentados.
+   Ajustes de contraste (AA) comentados.
    Fontes: Cinzel (títulos e numerais), Cormorant Garamond (serifa), Inter (texto).
    ========================================================================== */
 
@@ -471,7 +471,7 @@ details[open]{padding-bottom:10px}
 }
 
 /* ---------- 12. Musas na coluna do cabeçalho ----------
-   Arte própria (assets/img/musas/musas.svg): um <symbol> por musa, 240x420 (4:7),
+   Arte própria (assets/img/musas/musas-livres.svg): um <symbol> por musa, 240x420 (4:7),
    usado com <svg><use href>. O traço é currentColor e o fundo e o nome usam
    var(--card) e var(--goldtext), que o <use> herda da página; por isso a mesma
    arte serve aos temas claro e escuro sem duas versões. Abaixo de 1024px a musa
@@ -692,16 +692,7 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
 .panel.deep .mat b{color:var(--ink)}
 .panel.deep .mat span{color:var(--muted)}
 
-/* ---------- 17. Home: checklist do dia, como funciona, perguntas; chat do bot ---------- */
-.today{margin-top:22px;max-width:340px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
-.today-hd{display:flex;justify-content:space-between;align-items:baseline;font:700 11px/1 var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--goldtext);padding-bottom:10px;border-bottom:1px solid var(--line)}
-.today-hd small{font:500 11px/1 var(--body);letter-spacing:0;text-transform:none;color:var(--muted)}
-.today ul{list-style:none;margin:0;padding:0}
-.today li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:14px;color:var(--ink)}
-.today li:first-child{border-top:0}
-.today li i{font-style:normal;font-weight:700;color:var(--ok)}
-.today li.you{font-weight:600}
-.today li.you i{color:var(--goldtext)}
+/* ---------- 17. Home: como funciona, perguntas; chat do bot ---------- */
 .flow{list-style:none;margin:0;padding:0;display:grid;gap:0}
 .flow li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
 .flow li:first-child{border-top:0;padding-top:0}
