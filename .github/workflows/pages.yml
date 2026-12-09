@@ -27,14 +27,14 @@ jobs:
       - uses: actions/checkout@v4
 
       # Site estático, sem build: só separa o que é publicado.
-      # Rotas: /, /cases/, /tecnologia/, /sobre/, /pablo/, /materiais/recorrencias/, /materiais/metodo-de-estudo/
+      # Rotas: /, /cases/, /tecnologia/, /palestras/, /sobre/, /pablo/, /materiais/recorrencias/, /materiais/metodo-de-estudo/
       # _fontes/ (protótipos), README e LICENSE NÃO são publicados.
       - name: Montar pasta do site
         if: github.event.action != 'closed'
         run: |
           mkdir -p _site
           cp index.html robots.txt sitemap.xml favicon.ico site.webmanifest _site/
-          cp -r cases tecnologia sobre pablo materiais investidores proposta assets _site/
+          cp -r cases tecnologia palestras sobre pablo materiais investidores proposta assets _site/
           # Cache-busting: o GitHub Pages deixa CSS/JS em cache por 10 min no navegador.
           # Acrescenta ?v=<commit> aos arquivos de todas as páginas para cada deploy forçar a versão nova.
           V="${GITHUB_SHA::7}"
