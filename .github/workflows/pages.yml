@@ -28,7 +28,7 @@ jobs:
 
       # Site estático, sem build: só separa o que é publicado.
       # Rotas: /, /cases/, /tecnologia/, /palestras/, /sobre/, /pablo/, /materiais/recorrencias/, /materiais/metodo-de-estudo/
-      # _fontes/ (protótipos), README e LICENSE NÃO são publicados.
+      # README, LICENSE e .github/ NÃO são publicados.
       - name: Montar pasta do site
         if: github.event.action != 'closed'
         run: |
