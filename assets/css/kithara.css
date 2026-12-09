@@ -727,7 +727,7 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
 .quote::after{content:"\201D";position:absolute;right:16px;bottom:-30px;font:700 70px/1 var(--serif);color:var(--gold2)}
 .duo img{object-position:50% 20%;box-shadow:0 18px 40px -24px rgba(0,0,0,.5)}
 
-/* ---------- 19. /pablo/: topo B (palco) e C (arco) + seletor ---------- */
+/* ---------- 19. /pablo/: topo palco ---------- */
 .hv-palco{position:relative;min-height:min(88svh,780px);display:grid;align-items:end;overflow:hidden;background:#14110c;color:#F4F0E8;border-bottom:1px solid var(--gold)}
 .hv-palco .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 20%}
 .hv-palco::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,11,7,.96) 8%,rgba(14,11,7,.55) 42%,rgba(14,11,7,.05) 70%)}
@@ -745,30 +745,6 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
   .hv-palco .in{padding:0 32px}
   .hv-palco .cta{max-width:520px}
 }
-.hv-arco{border-bottom:1px solid var(--line)}
-.hv-arco .in{max-width:1120px;margin:0 auto;padding:22px 20px 30px;display:grid;gap:18px;justify-items:center;text-align:center}
-.arco{margin:0;width:min(72vw,300px);aspect-ratio:4/5;border-radius:999px 999px 4px 4px;overflow:hidden;outline:1px solid var(--gold);outline-offset:8px;box-shadow:0 24px 50px -28px rgba(0,0,0,.55)}
-.arco img{width:100%;height:100%;object-fit:cover;object-position:45% 18%;display:block}
-.hv-arco .txt{display:grid;gap:10px;justify-items:center}
-.hv-arco h1{font:700 clamp(44px,13vw,84px)/.95 var(--display);margin:0}
-.hv-arco h1 .goldtext{display:block}
-.hv-arco .lead{font:500 17px/1.45 var(--body);color:var(--muted);max-width:32ch;margin:0}
-.atalhos{display:grid;gap:8px;width:100%;max-width:440px;margin-top:6px}
-.atalhos a{display:grid;grid-template-columns:1fr auto;align-items:center;text-align:left;gap:2px 10px;padding:13px 16px;background:var(--card);border:1px solid var(--line);border-radius:4px;text-decoration:none;color:var(--ink);min-height:44px}
-.atalhos a:first-child{border-color:var(--gold);background:var(--soft)}
-.atalhos a::after{content:"→";grid-row:1 / span 2;grid-column:2;color:var(--goldtext)}
-.atalhos b{font:700 18px/1.2 var(--serif)}
-.atalhos span{font-size:13px;color:var(--muted)}
-@media (min-width:1024px){
-  .hv-arco .in{grid-template-columns:auto 1fr;justify-items:start;text-align:left;column-gap:72px;align-items:center;padding:56px 32px}
-  .hv-arco .txt{justify-items:start}
-  .arco{width:340px}
-}
-.testbar{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:60;display:flex;gap:6px;align-items:center;padding:6px;background:var(--deep);color:var(--ondeep);border:1px solid var(--gold);border-radius:999px;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);font:600 12px var(--body)}
-.testbar span{padding:0 6px}
-.testbar button{font:600 12px var(--body);min-height:36px;padding:0 12px;border-radius:999px;border:1px solid transparent;background:none;color:var(--ondeep);cursor:pointer}
-.testbar button[aria-pressed="true"]{background:var(--btn-a);color:var(--onbtn)}
-[data-hv][hidden]{display:none!important}
 @media (min-width:1024px){.hv-palco .bg{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 35%);mask-image:linear-gradient(to right,transparent 0,#000 35%)}.hv-palco::after{background:linear-gradient(to right,#14110c 30%,rgba(20,17,12,0) 60%)}}
 
 /* ---------- 20. Musas livres (sem moldura), ligadas ao texto da seção ---------- */
@@ -778,7 +754,7 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
   .sechead .muse-img{height:auto;width:clamp(200px,22vw,280px);margin:28px 0 0 -10px;opacity:.95}
 }
 
-/* ---------- 21. Home: topos B (case) e C (musa) ---------- */
+/* ---------- 21. Home: topo com vitrine do case ---------- */
 .hx .hx-in{display:grid;gap:26px}
 .hx h1{font-size:clamp(32px,8.6vw,58px)}
 .vitrine{position:relative;display:block;height:300px;text-decoration:none;color:inherit}
@@ -791,16 +767,11 @@ html:not([data-mode="dark"]) .zona-tech main > .sec .tag::before{color:var(--gol
 .vitrine .legenda small{font:700 10px var(--display);letter-spacing:.18em;color:var(--goldtext)}
 .vitrine .legenda b{font:700 20px/1.1 var(--serif)}
 .vitrine .legenda span{font-size:13px;color:var(--muted)}
-.palco-musa{position:relative;display:grid;justify-items:center}
-.musa-grande{width:min(70vw,300px);height:auto;color:var(--gold);opacity:.9}
-.palco-musa .today{margin-top:-40px;position:relative;width:min(100%,320px)}
 @media (min-width:1024px){
   .hx .hx-in{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;column-gap:64px;min-height:calc(86vh - var(--bar))}
   .hx h1{font-size:clamp(44px,4.4vw,64px)}
+  .hx .hx-in > .hx-txt{grid-column:1;grid-row:1}
+  .hx .hx-in > .vitrine{grid-column:2;grid-row:1}
   .vitrine{height:520px}
   .vitrine .ph{max-height:470px}
-  .musa-grande{width:min(32vw,440px)}
-  .palco-musa .today{position:absolute;left:0;bottom:24px;margin:0}
 }
-@media (min-width:1024px){.hx .hx-in > .hx-txt{grid-column:1;grid-row:1}.hx .hx-in > .vitrine,.hx .hx-in > .palco-musa{grid-column:2;grid-row:1}}
-@media (min-width:1024px){.hx-musa .palco-musa{justify-items:end;padding-bottom:90px}.hx-musa .palco-musa .today{left:0;bottom:0;width:290px}}
