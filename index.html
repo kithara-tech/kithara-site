@@ -49,32 +49,7 @@
 
 <main id="conteudo">
 <!-- ABERTURA: a cena primeiro (emoção), a promessa para quem contrata logo abaixo -->
-<header class="hero" data-hv="a">
-  <div class="wrap">
-    <p class="eyebrow">Kithara · agência de eventos musicais</p>
-    <h1>A música do seu evento, <span class="goldtext">sem você precisar pensar nela</span></h1>
-    <p class="sub">21h: a banda puxa aquele clássico e o time inteiro vai para perto do palco. Você está conversando com a diretoria, não procurando o técnico de som.</p>
-    <ul class="facts-row" aria-label="Em resumo">
-      <li>Um responsável do briefing ao último acorde</li>
-      <li>Banda ensaiada sob direção musical</li>
-      <li>SP e região · MG · RJ</li>
-    </ul>
-    <div class="cta">
-      <a class="btn solid" href="https://tally.so/r/ArBAZB">Pedir proposta</a>
-      <a class="btn line" href="https://wa.me/5512991745185?text=Oi%21%20Vi%20o%20site%20da%20Kithara%20e%20quero%20m%C3%BAsica%20para%20um%20evento.%0AData%20e%20cidade%3A%20%0AP%C3%BAblico%20estimado%3A%20%0ATipo%20de%20evento%3A%20">Chamar no WhatsApp</a>
-    </div>
-    <div class="today" aria-label="Exemplo do checklist do dia de um evento">
-      <div class="today-hd"><span>Seu evento · sexta</span><small>exemplo</small></div>
-      <ul>
-        <li class="ok"><span>Repertório escolhido e ensaiado</span><i>✓</i></li>
-        <li class="ok"><span>Som montado e passado · 18h</span><i>✓</i></li>
-        <li class="ok"><span>Banda no local · 18h30</span><i>✓</i></li>
-        <li class="you"><span>Você: aproveitar a festa</span><i>♪</i></li>
-      </ul>
-    </div>
-  </div>
-</header>
-<header class="hero hx hx-case" data-hv="b" hidden>
+<header class="hero hx hx-case">
   <div class="wrap hx-in">
     <div class="hx-txt">
       <p class="eyebrow">Kithara · agência de eventos musicais</p>
@@ -91,30 +66,6 @@
       <span class="ph p3"><img src="assets/posters/IMG_0620.jpg" alt="Rina no palco do ThanatoFest" width="720" height="1280"></span>
       <span class="legenda"><small>CASE · OUT/2026</small><b>ThanatoFest, no ITA</b><span>7 atrações · som e logística com a gente · ver vídeos →</span></span>
     </a>
-  </div>
-</header>
-<header class="hero hx hx-musa" data-hv="c" hidden>
-  <div class="wrap hx-in">
-    <div class="hx-txt">
-      <p class="eyebrow">Kithara · agência de eventos musicais</p>
-      <h1>A música do seu evento, <span class="goldtext">sem você precisar pensar nela</span></h1>
-      <p class="sub">Um responsável do briefing ao último acorde. SP e região, MG e RJ.</p>
-      <div class="cta">
-        <a class="btn solid" href="https://tally.so/r/ArBAZB">Pedir proposta</a>
-        <a class="btn line" href="https://wa.me/5512991745185?text=Oi%21%20Vi%20o%20site%20da%20Kithara%20e%20quero%20m%C3%BAsica%20para%20um%20evento.%0AData%20e%20cidade%3A%20%0AP%C3%BAblico%20estimado%3A%20%0ATipo%20de%20evento%3A%20">Chamar no WhatsApp</a>
-      </div>
-    </div>
-    <div class="palco-musa" aria-hidden="true">
-      <svg class="musa-grande" viewBox="0 0 188 188"><use href="assets/img/musas/musas-livres.svg#terpsicore"/></svg>
-      <div class="today">
-        <div class="today-hd"><span>Seu evento · sexta</span><small>exemplo</small></div>
-        <ul>
-          <li class="ok"><span>Repertório escolhido e ensaiado</span><i>✓</i></li>
-          <li class="ok"><span>Som passado · 18h</span><i>✓</i></li>
-          <li class="you"><span>Você: aproveitar a festa</span><i>♪</i></li>
-        </ul>
-      </div>
-    </div>
   </div>
 </header>
 
@@ -337,25 +288,6 @@
   </div>
 </section>
 </main>
-<!-- SELETOR DE TOPO (só para escolher; sai quando a versão for escolhida) -->
-<div class="testbar" role="group" aria-label="Escolher versão do topo">
-  <span>Topo:</span>
-  <button type="button" data-v="a" aria-pressed="true">A · atual</button>
-  <button type="button" data-v="b" aria-pressed="false">B · case</button>
-  <button type="button" data-v="c" aria-pressed="false">C · musa</button>
-</div>
-<script>
-(function(){
-  var bs=[].slice.call(document.querySelectorAll('.testbar button'));
-  function pick(v){
-    [].forEach.call(document.querySelectorAll('[data-hv]'),function(h){h.hidden=h.getAttribute('data-hv')!==v;});
-    bs.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-v')===v);});
-    try{history.replaceState(null,'','#topo-'+v);}catch(e){}
-  }
-  bs.forEach(function(b){b.addEventListener('click',function(){pick(b.getAttribute('data-v'));scrollTo(0,0);});});
-  var m=location.hash.match(/^#topo-([abc])$/); if(m) pick(m[1]);
-})();
-</script>
 
 <footer class="kfoot">
   <div class="meander" aria-hidden="true"></div>
